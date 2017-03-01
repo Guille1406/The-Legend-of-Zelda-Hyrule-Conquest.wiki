@@ -27,3 +27,52 @@ Constants: All in uppercase.
 
 
 
+
+Version List:
+
+0.1.0.0
+- Blit Map
+- Colisions
+- Player Move
+- Single Player/ Multi Player
+- Camera
+
+0.2.0.0
+- GamePad
+- Player Sprites and animations
+- Map Logic
+
+0.3.0.0
+- 1 Enemy
+- Pick up and throw Zelda
+- Basic attack
+
+0.4.0.0
+- Enemy sprites and animations
+- Tutorial
+- Scripts
+- 1 NPC
+
+0.5.0.0 
+- All the enemies
+- All the items
+
+0.6.0.0
+- Menus and map
+- Boss
+
+0.7.0.0 
+- All the map playable with all the puzzles
+
+0.8.0.0
+- All NPCs
+- Store / Ruppes
+- Sound and music
+
+0.9.0.0
+- Polish
+- Final animation
+
+1.0.0.0 
+- Polish
+- Test
