@@ -35,6 +35,10 @@ All in uppercase.
 
     #define TILE_COLLISION_ID 128
 
+
+#Target Hardware
+Our game will be released for Windows 7 (32 bits) or later with at least 2GB RAM. 
+
 #External Software:
 We will use Tiled for making maps and TexturePacker for sprites.
 
