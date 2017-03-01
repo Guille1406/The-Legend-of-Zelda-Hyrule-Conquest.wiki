@@ -1,14 +1,14 @@
 
 
 
-Introduction: 
+##Introduction: 
 This is the Technical Design Document for our latest project: The Legend of Zelda: Hyrule Conquest. 
 
 In this document we are gonna explain how the code is structured, the code style,the target hardware, the branching policy, the list of the versions and the UMLs. 
 
-Code style:
+##Code style:
 
-Files: 
+#Files: 
 We have different types of files. 
 
 Code files: The files for modules starts with "j1" . The files for scenes starts with "S_". 
@@ -18,17 +18,22 @@ Art files: This files will be in .png format. Underline instead of space in name
 Map files. This files will be in .tmx format. The data of this files is encoded in csv. Also the collision layers have an integer attribute named Navigation.
 
 
-Classes: Same as code files. The classes for modules starts with "j1". All the others start with capital letter.
+#Classes: 
+Same as code files. The classes for modules starts with "j1". All the others start with capital letter.
 
 
-Variables: All the variables are in lowercase.
+#Variables:
+All the variables are in lowercase.
 
-Constants: All in uppercase.
+#Constants: 
+All in uppercase.
 
 
+##External Software:
+We will use Tiled for making maps and TexturePacker for sprites.
 
 
-Version List:
+##Version List:
 
 0.1.0.0
 - Blit Map
