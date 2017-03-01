@@ -64,7 +64,7 @@ We will use Tiled for making maps and TexturePacker for sprites.
 - Scripts
 - 1 NPC
 
-**0.5.0.0 **
+**0.5.0.0**
 - All the enemies
 - All the items
 
@@ -72,7 +72,7 @@ We will use Tiled for making maps and TexturePacker for sprites.
 - Menus and map
 - Boss
 
-**0.7.0.0 **
+**0.7.0.0**
 - All the map playable with all the puzzles
 
 **0.8.0.0**
@@ -84,6 +84,6 @@ We will use Tiled for making maps and TexturePacker for sprites.
 - Polish
 - Final animation
 
-**1.0.0.0 **
+**1.0.0.0**
 - Polish
 - Test
