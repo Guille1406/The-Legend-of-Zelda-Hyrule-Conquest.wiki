@@ -35,3 +35,6 @@ Daniel Olondriz (Art Lead): https://github.com/danielolondriz
 Adrian Higuero (QA Lead): https://github.com/adrixdx
 
 Javi Ortiz (Game Designer): https://github.com/JaviOrtiz
+
+
+![](http://i.imgur.com/sd3mo0Z.jpg)
