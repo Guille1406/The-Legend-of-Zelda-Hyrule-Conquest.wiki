@@ -20,6 +20,24 @@ The videogame was led by Shigeru Miyamoto and was the only Zelda for the SNES co
 
 ----------------------------
 
+### Index
+
+1. [**Art Bible:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Art-Bible) Original art, new concepts arts and art purpose.
+
+2. [**Audio Bible:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Audio-Bible) All Fx and Music in the game.
+
+3. [**Game Design Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  Narrative, Game pilars, features, puzzles...
+
+4. [**Production Plan:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Production-Plan) Calendar with milestones, risk and contingency list, ecord of the meetings and postmortems.
+
+5. [**QA plan:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan) QA workflow.
+
+6. [**Technical Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Technical-Document) UML, code style, target hardware, performance budgets, branching policy, version list, changelist and build delivery method.
+
+7. [**UI Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document) Menus and HUD.
+
+
+---------------------------
 ### **Team Members**
 
 Nico Babot (Lead): https://github.com/nicobabot
