@@ -4,11 +4,12 @@
 
 ### Deadlines Calendar
 
-+ march 10th: Concept Discovery 
-+ april 5th: (Vertical Slice)
-+ may 5th: (Alpha)
-+ 
++ March 10th: Concept Discovery 
++ April 5th: (Vertical Slice)
++ May 5th: (Alpha)
++ May 29th: (Gold)
 
 ### Internal Calendar
+
 
 
