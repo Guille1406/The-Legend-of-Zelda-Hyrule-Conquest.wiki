@@ -28,8 +28,14 @@
 ### Definition of Done
 
 v0.1.0.0
- * as
- -assd
+ 
+* A map can be created and painted with its layers.
+* The collisions system is working.
+* The player can move across from world
+* The single player and the multiplayer mode can be selected
+* the camera moves with the characters. 
+* the camera split on multiplayer mode
+ 
 v0.2.0.0
 
 + v0.3.0.0
