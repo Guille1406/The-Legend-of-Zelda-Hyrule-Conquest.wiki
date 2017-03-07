@@ -31,25 +31,27 @@ v0.1.0.0
  
 * A map can be created and painted with its layers.
 * The collisions system is working.
-* The player can move across from world
-* The single player and the multiplayer mode can be selected
+* The player can move across the world.
+* The single player and multiplayer mode can be selected.
 * the camera moves with the characters. 
-* the camera split on multiplayer mode
+* the camera split on multiplayer mode.
  
 v0.2.0.0
 
-+ v0.3.0.0
+*The player can use Gamepads to play the game
+*A basic UI is perfectly functional and handles simple orders.
+v0.3.0.0
 
-+ v0.4.0.0
+v0.4.0.0
 
-+ v0.5.0.0
+v0.5.0.0
 
-+ v0.6.0.0
+v0.6.0.0
 
-+ v0.7.0.0
+v0.7.0.0
 
-+ v0.8.0.0
+v0.8.0.0
 
-+ v0.9.0.0 
+v0.9.0.0 
 
 
