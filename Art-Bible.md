@@ -2,9 +2,9 @@ This document will be of use for anyone who wants to check anything about the ar
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/front%20page.png)
 
-***
+* * *
 
-## Art Style
+## **Art Style**
 
 As for our game, in general, we will use Pixel Art as a standard. For our world, we based our art on the Zelda’s A link to the past tileset. However, some major changes were made. The color palette was changed to a more colorful one, adapted to the feeling we want to transmit to the player. The tileset was changed from an 8x8bit tileset to a 16x16bit tileset, so that we have more freedom when doing animations. There will be more animations added to the tileset, like bushes and grass moving.
 
@@ -15,7 +15,7 @@ Regarding to the Character art, we used the sprites of Zelda: Minish Cap as a re
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/crew.png)
 
-## Setting
+## **Setting**
 
 This game will be set in Hyrule Kingdom, including different biomes, like dungeon, forest, cave, mountain and Hyrule Castle. As mentioned before there will be artistic variations to adapt the biomes to our game. Here are some examples:
 
@@ -37,7 +37,7 @@ This game will be set in Hyrule Kingdom, including different biomes, like dungeo
 ### Dungeon
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dungeon.gif)
 
-# HUD
+# **HUD**
 
 HUD will be changed in order to fit more properly the nowadays controller inputs. Here is an early mattepainting of the HUD (Not final art). Some changes will be made in order to clearly show which weapon has each player.
 
@@ -49,7 +49,7 @@ Every time a conversation is started, there will be displayed an art of the char
 
 ------------------------------------
 
-#Character art
+#**Character art**
 
 This is the rooster of the main characters of the story:
 
