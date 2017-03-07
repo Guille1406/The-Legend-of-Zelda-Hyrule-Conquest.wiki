@@ -7,6 +7,10 @@
 
 ###Stabilization Procedure
 
+There will be 10 releases, and there will be a QA Test for everyone:
+
+v.0.1.X:First release
+
 ###Bug Classification
 
 ###Play Testing
