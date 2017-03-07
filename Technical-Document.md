@@ -13,9 +13,9 @@ We have different types of files.
 
 **Code files:** The files for modules starts with "j1" . The files for scenes starts with "S_". 
 
-**Art files:** This files will be in .png format. Underline instead of space in names.
+**Art files:** These files will be in .png format. Underline instead of space in names.
 
-**Map files:** This files will be in .tmx format. The data of this files is encoded in csv. Also the collision layers have an integer attribute named Navigation.
+**Map files:** These files will be in .tmx format. The data of these files is encoded in csv. Also the collision layers have an integer attribute named Navigation.
 
 
 ##Classes: 
