@@ -14,10 +14,10 @@
 + March 8th: v0.1.0.0 
 + March 17th: v0.2.0.0
 + March 31th: v0.3.0.0 (Vertical Slice)
-+ April 8th: v0.4.0.0  (Alpha)
++ April 8th: v0.4.0.0  
 + April 18th: v0.5.0.0
-+ April 28th: v0.6.0.0 (Alpha)
-+ May 8th: v0.7.0.0
++ April 28th: v0.6.0.0 
++ May 8th: v0.7.0.0 (Alpha)
 + May 16th: v0.8.0.0
 + May 21th: v0.9.0.0
 + May 24th: v1.0.0.0 (Gold)
@@ -42,7 +42,7 @@
 * A basic UI is perfectly functional and handles simple orders.
 * The game contains all the sprites and animations of the principal characters 
 
-**v0.3.0.0**
+**v0.3.0.0 (Vertical Slice)**
 
 * The enemy AI follows a simple logic and is capable of attacking the player.
 * Link can lift and throw Zelda or any object. 
@@ -66,7 +66,7 @@
 * The mini map is working and printed. it can show the position of the principal characters.
 * the boss is able to fight with win/lose conditon. 
 
-**v0.7.0.0**
+**v0.7.0.0 (Alpha)**
 
 * All the map and puzzles are playable
 
@@ -83,7 +83,7 @@
 * All the animations of the game are perfectly working.
 
 
-**v1.0.0.0**
+**v1.0.0.0 (Gold)**
 
 * Final Polish.
 * Gold of the game released.
