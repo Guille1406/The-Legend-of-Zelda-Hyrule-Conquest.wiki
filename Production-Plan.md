@@ -49,9 +49,14 @@
 * All the basic attacks of both characters are fully implemented.
 
 **v0.4.0.0**
-* All the enemies sprites and animations are implemetned
-v0.5.0.0
+* All the enemies sprites and animations are implemeted.
+* The first dungeon and tutorial is already playable.
+* the Module script is implemented
+* An NPC is printed on the game
 
+**v0.5.0.0**
+
+* All the enemies 
 **v0.6.0.0**
 
 **v0.7.0.0**
