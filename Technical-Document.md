@@ -37,19 +37,19 @@ All in uppercase.
 
 
 #Target Hardware
-Our game will be released for Windows 7 (32 bits) or later with at least 2GB RAM. 
+Our game will be released for Windows 7 (32 bits) or later, with at least 2GB RAM. 
 
 #External Software:
 We will use Tiled for making maps and TexturePacker for sprites.
 
 #Spritesheet
-With the help of TexturePacker the spritsheet will be a .xml document with the following information:
+With the help of TexturePacker the spritsheet will be an .xml document with the following information:
 
 **Name:** Every sprite of the same animation will have the same name. For example "Link_attack_down".
 
-**Rect:** We will take the rect of the sprite in the sprite sheet with four variables. X,Y, width and height. 
+**Rect:** We will take the Rect of the sprite in the sprite sheet with four variables. X,Y, width and height. 
 
-**Pivot:** This variables will help to Blit the sprites correctly.
+**Pivot:** These variables will help to Blit the sprites correctly.
 
 
 
@@ -62,7 +62,7 @@ Every map will contain at least three layers:
 
 **Logic Layer:** This layer contains all the logic information of the scene. Like doors, chests enemies positions...
 
-If the scene have different heights we will have one of this layers for every height map.
+If the scene has different heights we will have one of these layers for every height map.
 
 
 #Version List:
@@ -118,3 +118,6 @@ If the scene have different heights we will have one of this layers for every he
 
 
 #UML
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/FLOW DIAGRAM.jpg)
+
