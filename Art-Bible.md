@@ -2,6 +2,7 @@ This document will be of use for anyone who wants to check anything about the ar
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/front%20page.png)
 
+***
 
 ## Art Style
 
@@ -17,12 +18,26 @@ Regarding to the Character art, we used the sprites of Zelda: Minish Cap as a re
 ## Setting
 
 This game will be set in Hyrule Kingdom, including different biomes, like dungeon, forest, cave, mountain and Hyrule Castle. As mentioned before there will be artistic variations to adapt the biomes to our game. Here are some examples:
+
+### Hyrule Fields
+(Forest variation)
+
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/terrain%201.gif)
+
+### Deep Forest 
+(Forest variation)
+
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/forest.gif)
+
+### Crimson Lake 
+(Forest variation)
+
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/pink%20forest.gif)
+
+### Dungeon
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dungeon.gif)
 
-## HUD
+# HUD
 
 HUD will be changed in order to fit more properly the nowadays controller inputs. Here is an early mattepainting of the HUD (Not final art). Some changes will be made in order to clearly show which weapon has each player.
 
@@ -32,7 +47,9 @@ Every time a conversation is started, there will be displayed an art of the char
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/%5E94FD2DC59CE612C400B3BB48BBA1411D7F9F5E596517424369%5Epimgpsh_fullsize_distr.png)
 
-##Character art
+------------------------------------
+
+#Character art
 
 This is the rooster of the main characters of the story:
 
