@@ -5,7 +5,11 @@ This document will be of use for anyone who wants to check anything about the ar
 
 As for our game, in general, we will use Pixel Art as a standard. For our world, we based our art on the Zelda’s A link to the past tileset. However, some major changes were made. The color palette was changed to a more colorful one, adapted to the feeling we want to transmit to the player. The tileset was changed from an 8x8bit tileset to a 16x16bit tileset, so that we have more freedom when doing animations. There will be more animations added to the tileset, like bushes and grass moving.
 
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/mockup.png)
+
 Regarding to the Character art, we used the sprites of Zelda: Minish Cap as a reference. Link sprites will be quite similar to the ones in that game, with minor changes. The original characters as Zelda or Dark Ojity will be original sprites, adapting them to the Minish Cap Art Style. The rooster of enemies will be taken from A link to the past art sheets.
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/crew.png)
 
 ## Setting
 
