@@ -41,18 +41,18 @@ Exemples:
 
 ####By type:
 
-*Gameplay 
+* Gameplay 
 
-*UI
+* UI
 
-*IA(Enemies & NPCs)
+* IA(Enemies & NPCs)
 
-*Collision
+* Collision
 
-*Graphics
+* Graphics
 
-*Sounds & Music
+* Sounds & Music
 
-*Text
+* Text
 
 ###Play Testing
