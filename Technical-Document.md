@@ -119,5 +119,5 @@ If the scene has different heights we will have one of these layers for every he
 
 #UML
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/FLOW DIAGRAM.jpg)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/FLOW DIAGRAM.png)
 
