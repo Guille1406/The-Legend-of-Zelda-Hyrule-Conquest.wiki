@@ -22,6 +22,14 @@
 + May 21th: v0.9.0.0
 + May 24th: v1.0.0.0 (Gold)
 
+
+##Risk and Contingency List
+
+#Risk Analisys
+
+#Contingency Plan 
+
+
 ##User Stories and Definition of Done
 ### User Story 
 
@@ -87,4 +95,6 @@
 
 * Final Polish.
 * Gold of the game released.
+
+##Record of the meeetings
 
