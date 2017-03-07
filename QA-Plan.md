@@ -27,8 +27,10 @@ Exemples:
 
 -The game crash.
 
-**High Priority Bug**:
+**High Priority Bug**: Bug that negatively affect gameplay, but don’t produce crash. It can`t be in the last release.
 
-**Low Priority Bug**:
+**Low Priority Bug**: Bug that don’t significantly affect gameplay, and it's difficult to detect. 
+
+####By type:
 
 ###Play Testing
