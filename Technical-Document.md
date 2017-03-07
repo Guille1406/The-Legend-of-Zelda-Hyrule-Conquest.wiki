@@ -15,7 +15,7 @@ We have different types of files.
 
 **Art files:** These files will be in .png format. Underline instead of space in names.
 
-**Map files:** These files will be in .tmx format. The data of these files is encoded in csv. Also the collision layers have an integer attribute named Navigation.
+**Map files:** These files will be in .tmx format. The data of these files are encoded in csv. Also the collision layers have an integer attribute named Navigation.
 
 
 ##Classes: 
