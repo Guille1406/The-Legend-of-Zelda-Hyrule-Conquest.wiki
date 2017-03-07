@@ -38,31 +38,53 @@
  
 **v0.2.0.0**
 
-* The game can be played with a console Gamepad.
+* The game can be played with a console gamepad.
 * A basic UI is perfectly functional and handles simple orders.
 * The game contains all the sprites and animations of the principal characters 
 
 **v0.3.0.0**
 
-* An enemy is fully and correctly implemented on game and can move throught the map
+* The enemy AI follows a simple logic and is capable of attacking the player.
 * Link can lift and throw Zelda or any object. 
 * All the basic attacks of both characters are fully implemented.
 
 **v0.4.0.0**
+
 * All the enemies sprites and animations are implemeted.
 * The first dungeon and tutorial is already playable.
-* the Module script is implemented
-* An NPC is printed on the game
+* the Module script is implemented.
+* An NPC is printed on the game.
 
 **v0.5.0.0**
-
-* All the enemies 
+* All the enemies are implemented and included on the game.
+* All the items are implemented and included on the game.
+ 
 **v0.6.0.0**
+
+* Menus is added. You can change the current item and you can open the mini-map.
+* Map is already designed and printed in the game.
+* The mini map is working and printed. it can show the position of the principal characters.
+* the boss is able to fight with win/lose conditon. 
 
 **v0.7.0.0**
 
+* All the map and puzzles are playable
+
 **v0.8.0.0**
+
+* All the NPC are printed and you can interact with them. 
+* the player can buy on the store and can collect Ruppies on the map.
+* The game has all the fx sounds and musics.
+
 
 **v0.9.0.0** 
 
+* Bug hunting and Polish.
+* All the animations of the game are perfectly working.
+
+
+**v1.0.0.0**
+
+* Final Polish.
+* Gold of the game released.
 
