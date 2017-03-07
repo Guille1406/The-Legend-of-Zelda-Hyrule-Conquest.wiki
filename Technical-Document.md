@@ -40,7 +40,23 @@ All in uppercase.
 Our game will be released for Windows 7 (32 bits) or later with at least 2GB RAM. 
 
 #External Software:
-We will use Tiled for making maps and TexturePacker for sprites.
+We will use Tiled for making maps and TexturePacker for sprites. All the maps are in .xml format.
+
+#Spritesheet
+With the help of TexturePacker the spritsheet will be a .xml document with the following information:
+**Name:** Every sprite of the same animation will have the same name. For example "Link_attack_down".
+**Rect:** We will take the rect of the sprite in the sprite sheet with four variables. X,Y, width and height. 
+**Pivot:** This variables will help to Blit the sprites correctly.
+
+
+#Maps
+Every map will contain at least three layers:
+
+**Sprite Layer:** This layer contains all the sprites. Only this layer will be printed.
+**Collisions Layer:** This layer contains the collision information.
+**Logic Layer:** This layer contains all the logic information of the scene. Like doors, chests enemies positions...
+
+If the scene have different heights we will have one of this layers for every height map.
 
 
 #Version List:
