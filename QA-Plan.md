@@ -41,4 +41,18 @@ Exemples:
 
 ####By type:
 
+*Gameplay 
+
+*UI
+
+*IA(Enemies & NPCs)
+
+*Collision
+
+*Graphics
+
+*Sounds & Music
+
+*Text
+
 ###Play Testing
