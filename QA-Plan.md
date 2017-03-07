@@ -11,7 +11,9 @@ There will be 10 releases, and there will be a QA Test for everyone:
 
 v.0.1.X: First release
 
-####wqererwq
+
+
+v.1.X: Last release (Gold Version) 
 
 ###Bug Classification
 
