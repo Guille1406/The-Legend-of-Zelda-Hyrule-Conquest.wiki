@@ -1,7 +1,8 @@
 ##Index
 
-##Stabilization Procedure
 
-##Bug Classification
+###Stabilization Procedure
 
-##Play Testing
+###Bug Classification
+
+###Play Testing
