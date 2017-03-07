@@ -19,7 +19,7 @@ We have different types of files.
 
 
 ##Classes: 
-Same as code files. The classes for modules starts with "j1". All the others start with capital letter.
+Same as code files. The classes for modules starts with "j1". All the others start with a capital letter.
 
     class j1Input{
 
