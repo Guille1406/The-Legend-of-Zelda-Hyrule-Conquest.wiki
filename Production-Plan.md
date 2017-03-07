@@ -38,12 +38,18 @@ v0.1.0.0
  
 v0.2.0.0
 
-*The player can use Gamepads to play the game
-*A basic UI is perfectly functional and handles simple orders.
+* The game can be played with a console Gamepad.
+* A basic UI is perfectly functional and handles simple orders.
+* The game contains all the sprites and animations of the principal characters 
+
 v0.3.0.0
 
-v0.4.0.0
+* An enemy is fully and correctly implemented on game and can move throught the map
+* Link can lift and throw Zelda or any object. 
+* All the basic attacks of both characters are fully implemented.
 
+v0.4.0.0
+*
 v0.5.0.0
 
 v0.6.0.0
