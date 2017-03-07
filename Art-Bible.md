@@ -1,11 +1,14 @@
 This document will be of use for anyone who wants to check anything about the artistic part of our game Zelda: Hyrule Conquest (WIP). It will describe the looks and feels of our game and will explain the reasoning behind every decision concerning the artistic part.
 
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/front%20page.png)
+
 
 ## Art Style
 
 As for our game, in general, we will use Pixel Art as a standard. For our world, we based our art on the Zelda’s A link to the past tileset. However, some major changes were made. The color palette was changed to a more colorful one, adapted to the feeling we want to transmit to the player. The tileset was changed from an 8x8bit tileset to a 16x16bit tileset, so that we have more freedom when doing animations. There will be more animations added to the tileset, like bushes and grass moving.
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/mockup.png)
+   ![MAP](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/mockup.png)
+![MAP](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/real-big-bush.gif)
 
 Regarding to the Character art, we used the sprites of Zelda: Minish Cap as a reference. Link sprites will be quite similar to the ones in that game, with minor changes. The original characters as Zelda or Dark Ojity will be original sprites, adapting them to the Minish Cap Art Style. The rooster of enemies will be taken from A link to the past art sheets.
 
@@ -17,23 +20,38 @@ This game will be set in Hyrule Kingdom, including different biomes, like dungeo
 
 ## HUD
 
-HUD will be changed in order to fit more properly the nowadays controller inputs. Here is an early mattepainting of the HUD. Some changes will be made in order to clearly show which weapon has each player.
+HUD will be changed in order to fit more properly the nowadays controller inputs. Here is an early mattepainting of the HUD (Not final art). Some changes will be made in order to clearly show which weapon has each player.
 
-Every time a conversation is started, there will be displayed an art of the character talking.
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/%5E276DE5F67815DBD39ADE011974D516605D79FE4211CA5A8F6A%5Epimgpsh_fullsize_distr.png)
+
+Every time a conversation is started, there will be displayed an art of the character talking. Here's another early mockup of the conversation UI.
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/%5E94FD2DC59CE612C400B3BB48BBA1411D7F9F5E596517424369%5Epimgpsh_fullsize_distr.png)
 
 ##Character art
 
 This is the rooster of the main characters of the story:
 
-•	Link: As of this character, no variations were thought, and as said, will be based on Toon Link. More specifically from the Minish Cap Link.
+•	**Link:** As of this character, no variations were thought, and as said, will be based on Toon Link. More specifically from the Minish Cap Link.
 
-•	Zelda: The redesign of Zelda was made in order to change the feeling that she was just a princess. That’s why we changed the dress to a shorter blue one, and gave her a ponytail, since now she is ready to fight alongside Link. The blue color was chosen to differentiate Link from Zelda, and to differentiate her from the background.
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/real%20big%20link.png)
 
-•	Mysterious Messenger: As for this one we wanted to give him/her the mysterious feeling, not knowing if this one is really your ally or a foe. That’s why we chose purple and yellow for the palette. Some details of its design may help the player find out the real identity of this character.
+•	**Zelda:** The redesign of Zelda was made in order to change the feeling that she was just a princess. That’s why we changed the dress to a shorter blue one, and gave her a ponytail, since now she is ready to fight alongside Link. The blue color was chosen to differentiate Link from Zelda, and to differentiate her from the background.
 
-•	Dark Ogity: Main villain of the story. Many iterations were made to design this character. This is the final iteration of its shadow.
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20mockup.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/princess-zelda-animation-big.gif)
 
-•	Final Boss: As for this one, the design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing.
+•	**Mysterious Messenger:** As for this one we wanted to give him/her the mysterious feeling, not knowing if this one is really your ally or a foe. That’s why we chose purple and yellow for the palette. Some details of its design may help the player find out the real identity of this character.
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/messenger.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/real%20big%20messenger.png)
+
+•	**Dark Ogity:** Main villain of the story. Many iterations were made to design this character. The palette was chosen as dark purple and red both mean danger and darkness. The main part that diferentiates this enemy from the messenger, apart from being bigger, is his face is darker and he has a big bright red eye. This is the final iteration of its shadow. 
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/boss%20shadow.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dark_Ogity_big.gif)
+
+•	**Final Boss:** Like the villain, Zelda and the messenger, the boss was made from scratch. The design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing.
 
 
 ##Technical Guidelines
