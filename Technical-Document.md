@@ -55,6 +55,7 @@ We will use Tiled for making maps and TexturePacker for sprites.
 **0.2.0.0**
 - GamePad
 - Player Sprites and animations
+- Basic UI
 - Map Logic
 
 **0.3.0.0**
