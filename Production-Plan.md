@@ -100,5 +100,5 @@ In our company we have a Risk list about things that can go wrong, like the lack
 * Final Polish.
 * Gold of the game released.
 
-##Record of the meeetings
+##Record of the meetings
 
