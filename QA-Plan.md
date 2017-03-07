@@ -29,7 +29,15 @@ Exemples:
 
 **High Priority Bug**: Bug that negatively affect gameplay, but don’t produce crash. It can`t be in the last release.
 
+Exemples:
+
+-Collision bug, player can go through objects. 
+
 **Low Priority Bug**: Bug that don’t significantly affect gameplay, and it's difficult to detect. 
+
+Exemples:
+
+-Objects have a small patch of corrupted or missing graphics.
 
 ####By type:
 
