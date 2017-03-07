@@ -13,7 +13,7 @@ v.0.1.X: First release
 
 v.0.7.X: Alpha Release
 
-v.1.X: Last release (Gold Version) 
+v.1.0.X: Last release (Gold Version) 
 
 ###Bug Classification
 
