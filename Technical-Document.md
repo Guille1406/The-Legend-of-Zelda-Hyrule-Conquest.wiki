@@ -75,6 +75,7 @@ We will use Tiled for making maps and TexturePacker for sprites.
 
 **0.6.0.0**
 - Menus and map
+- Mini map
 - Boss
 
 **0.7.0.0**
