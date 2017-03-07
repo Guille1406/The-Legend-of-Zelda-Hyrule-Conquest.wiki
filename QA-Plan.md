@@ -29,6 +29,6 @@ Exemples:
 
 **High Priority Bug**:
 
-**Low Priority Bug*:
+**Low Priority Bug**:
 
 ###Play Testing
