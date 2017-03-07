@@ -19,6 +19,16 @@ There will be a first version of every release (v.0.X.0) without QA Test, and th
 
 ###Bug Classification
 
+####By Priority
 
+**Critical Bug**: Bug that prevent continued gameplay or progression. Must be solved in the less time needed, even if the next release has to be delayed.
+
+Exemples:
+
+-The game crash.
+
+**High Priority Bug**:
+
+**Low Priority Bug*:
 
 ###Play Testing
