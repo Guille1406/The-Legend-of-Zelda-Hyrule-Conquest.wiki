@@ -4,7 +4,7 @@
 #Introduction: 
 This is the Technical Design Document for our latest project: The Legend of Zelda: Hyrule Conquest. 
 
-In this document we are gonna explain how the code is structured, the code style,the target hardware, the branching policy, the list of the versions and the UMLs. 
+In this document we are going to explain how the code is structured, the code style,the target hardware, the branching policy, the list of the versions and the UMLs. 
 
 #Code style:
 
