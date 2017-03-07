@@ -22,10 +22,14 @@
 + May 21th: v0.9.0.0
 + May 24th: v1.0.0.0 (Gold)
 
-
+## Executive Sumary 
+ 
+**What is the Product**
 ##Risk and Contingency List
 
-#Risk Analisys
+###Risk Plan
+
+In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have three options: Avoid it , mitigate it or accept it, depending of the huge and
 
 #Contingency Plan 
 
