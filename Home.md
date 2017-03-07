@@ -1,7 +1,7 @@
 #**The legend of Zelda Hyrule Conquest**
 ![Hyrule Conquest](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20tittle.png?raw=true)
 
-We are Summit Games and we are developing The legend of Zelda Hyrule Conquest. Is a cooperative puzzle game. In this game Zelda and Link will be playable. Is a videogame made by fans for fans.
+We are Summit Games and we are developing The legend of Zelda Hyrule Conquest. Is a cooperative puzzle game. In this game Zelda and Link will be playable and it's made by fans for fans.
 
 ----------------------------------
 
