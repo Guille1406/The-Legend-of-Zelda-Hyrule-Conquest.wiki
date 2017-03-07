@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/0B_8GXZQr3sZCVEhaendtc0JNcHM/view?usp=sharing)
+![](https://raw.githubusercontent.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/master/Wiki%20pictures/UI%20Diagram.png)
