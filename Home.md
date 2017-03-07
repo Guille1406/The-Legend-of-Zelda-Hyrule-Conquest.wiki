@@ -7,8 +7,11 @@ We are Summit Games and we are developing The legend of Zelda Hyrule Conquest. I
 
 
 ## We have been inspired by:
-![](https://upload.wikimedia.org/wikipedia/en/5/56/The_Legend_of_Zelda_Four_Swords_Adventures_Game_Cover.jpg)
+
 ![](https://upload.wikimedia.org/wikipedia/en/d/db/The_Legend_of_Zelda_Tri_Force_Heroes_Boxart.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/en/5/56/The_Legend_of_Zelda_Four_Swords_Adventures_Game_Cover.jpg)
+
 ![](https://zeldawiki.org/images/thumb/9/93/ZeldaMinishCap_BoxArt.jpg/260px-ZeldaMinishCap_BoxArt.jpg)
 
 And obviously:
