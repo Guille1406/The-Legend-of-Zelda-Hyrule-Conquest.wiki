@@ -15,6 +15,8 @@ v.0.7.X: Alpha Release
 
 v.1.0.X: Last release (Gold Version) 
 
+There will be a first version of every release (v.0.X.0) without QA Test, and then some versions will be released after QA Tests. First one will be done by QA Lider, and when we get an stabilized version, we get external people to do Play Testing.
+
 ###Bug Classification
 
 ###Play Testing
