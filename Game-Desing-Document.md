@@ -1,18 +1,24 @@
 
 #Index
+1.[Intro](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Intro)   
+2.[Overview](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Overview)  
+      
+
+
+
 
 #Intro
 A strange and dangerous presence threatens to conquer and subdue the kingdom of hyrule under darkness.
 It is not the first time the kingdom needs your help, but this time you will not be alone.
 Recruit your partner for an original adventure in the kingdom of hyrule
 
-**The legend of Zelda: Hyrule Conquest**
+**The Legend Of Zelda: Hyrule Conquest**
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 #Overview
 
-In zelda hyrule conquest, you must join your partner in a unique adventure in which your synergy when fighting and solving puzzles will make you emerge victorious from each room full of enemies and enigmas.
+In **The Legend Of Zelda: Hyrule Conquest**, you must join your partner in a unique adventure in which your synergy when fighting and solving puzzles will make you emerge victorious from each room full of enemies and enigmas.
 
 Link and Zelda will join forces in this multiplayer adventure, completing puzzles for two players and fighting against different enemies.
 To overcome it you will have available unique weapons for each player being Link a melee character and Zelda a ranged character.
@@ -27,6 +33,31 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
+
+
+#Mechanics
+On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Characters)  
+The main ones are:
+
+Move  
+Melee Attack  
+Block Attack  
+Ranged Attack  
+Piggybacking Zelda  
+Throw boomerang  
+Push objects  
+Breaking objects  
+Tumble  
+Buy Heart Containers  
+Pick Hearts  
+Pick Rupee  
+
+[Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
+
+#Dynamics
+
+#Characters
+
 
 
 #Enemies
