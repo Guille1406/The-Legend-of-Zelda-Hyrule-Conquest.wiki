@@ -5,6 +5,8 @@
 
 * [Play Testing](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#play-testing)
 
+* [Issues]((https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#issues))
+
 ###Stabilization Procedure
 
 There will be 10 releases, and there will be a QA Test for everyone:
@@ -60,5 +62,9 @@ Exemple:
 This is the methodology we gonna use to make the true releases:
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/QA%20Plan.png?raw=true)
+
+###Issues
+
+![](http://helicaltech.com/wp-content/uploads/2015/12/bugcycle1.png)
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
