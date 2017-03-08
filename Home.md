@@ -25,7 +25,7 @@ The videogame was led by Shigeru Miyamoto and was the only Zelda for the SNES co
 ----------------------------
 
 ## Story of the game
-_Extracted from wikipedia:_
+_Extracted from wikipedia:_ [A Link To the Past Story Wikipedia](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past#Story)
 
 A Link to the Past is a prequel to the original The Legend of Zelda and Zelda II: The Adventure of Link. At the beginning of the game, a young boy named Link is awakened by a telepathic message from Princess Zelda, who says that she is locked in the dungeon of nearby Hyrule Castle. As the message closes, Link finds his uncle ready for battle, telling Link to remain in bed. After his uncle leaves, however, Link ignores his uncle's command and follows him to the dungeons under Hyrule Castle. When he arrives, he finds his uncle mortally wounded. Link's uncle tells Link to rescue Princess Zelda from her prison, giving him his sword and shield. Link navigates the castle and rescues Zelda from her cell, and the two escape into a secret passage through the sewers that leads to a sanctuary.
 
