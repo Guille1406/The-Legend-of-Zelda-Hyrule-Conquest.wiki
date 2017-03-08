@@ -1,5 +1,7 @@
 #UI Flow Diagram
 
+The art of the ui is going to be modified respect from the original The Legend of Zelda to Link to he Past, as it has not yet finished producing, what is seen in this section are mockups of provisional art and layouts with boxes to make an idea of the position and size.
+
 ##Diagram and how to interpret it
 In the diagram you can see the flow, the menus and the options that are in the game.
 The arrows with a continued line indicates a change of screen, the discontinuations indicate that this option is in the same screen, for example, in the main menu, there's campaign, options, credits and quit, when you press campaign, another screen apears with continue and new game.
