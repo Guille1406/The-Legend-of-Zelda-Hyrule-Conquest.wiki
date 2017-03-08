@@ -102,4 +102,17 @@ In our company we have a Risk list about things that can go wrong, like the lack
 
 ##Record of the meetings
 
+### 1st Meeting 
+
+### 2nd Meeting 
+
+### 3rd Meeting 
+
+### 4th Meeting 
+
+### 5th Meeting 
+
+### 6th Meeting 
+
+
 
