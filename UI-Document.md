@@ -15,6 +15,8 @@ When the language has been chosen, an art image of the game and a label that say
 When you click campaign, a new screen opens with the buttons Continue and New Game. From this screen you can return to the main menu with the back button in the bottom right corner.
 When you click New Game, you will jump to a game mode selection screen, 1 or 2 players, if you choose 1, start the game, if you choose 2, an information message will come saying that player 1 will be Link and 2 Zelda. If a key is pressed, as the text has already been read, the game starts. If New Game is clicked with a saved game, a warning message will appear that the saved game will be overwritten, with the option of yes (proceed with the behavior described above) and no, return to the campain menu.
 When clicking Continue, choose game mode, 1 or 2 and proceed with the behavior described above, and continue the game saved.
+The layout of this screen will be like this:
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%205.jpg?raw=true)
 ###Options
 
 ###Credits
