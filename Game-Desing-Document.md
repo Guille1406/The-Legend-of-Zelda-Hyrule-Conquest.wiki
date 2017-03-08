@@ -70,6 +70,29 @@ Players should use these dynamics and the [Mechanics](https://github.com/Guille1
 
 #Characters
 
+##Link
+The player one Character, the hero of hyrule and an expert swordsman, usually travels alone but this time will be well accompanied.
+
+Specialized in melee combat, you can attack with your sword or master sword in default, in addition can take cover with your shield. You can carry your partner in the back to reach high places and gain strategic advantage or solve different puzzles.  
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/link%20pixel.png)
+
+##Zelda
+
+Commonly confused with link is the princess of the kingdom of hyrule, damsel in trouble who has decided to save his kingdom next to Link.
+One shoot, one kill. Bowmaster and very skillfull with the boomerang, agile and lightweight, you can climb to the back of Link to reach high places and gain strategic advantage or solve different puzzles.
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20pixel.png)
+
+##Mysterious Messenger(Zelda from the future)
+
+A mysterious messenger who comes to help our heroes, appears and disappears without Zelda and Link realise. Finally reveals his true identity when he is wounded in a battle.  
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/messenger%20pixel.png)
+
+
+##Dark Ogity
+
 
 
 #Enemies
