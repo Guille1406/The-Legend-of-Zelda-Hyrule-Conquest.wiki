@@ -31,6 +31,9 @@
 
 In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have three options: Avoid it , mitigate it or accept it, depending of the huge and
 
+| **Risk** | **Probability** | **Impact**| 
+|------|-------------|--------|
+|
 #Contingency Plan 
 
 
