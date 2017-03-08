@@ -5,7 +5,7 @@
 
 * [Play Testing](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#play-testing)
 
-* [Issues]((https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#issues))
+* [Issues](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#issues)
 
 ###Stabilization Procedure
 
