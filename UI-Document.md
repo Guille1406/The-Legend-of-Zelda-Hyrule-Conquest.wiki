@@ -8,11 +8,13 @@ The arrows with a continued line indicates a change of screen, the discontinuati
 Right click and open it in another window to be able to make zoom and examine the diagram.
 ##Diagram Explanation
 ###Main menu
-When you run the game, the logo of the studio appears, then the discreminder, followed by a screen with a label of "Choose the game language" and three buttons with each language, this screen can be modified to less languages or suppressed as a contingency measure.
+When you run the game, the logo of the studio appears, then the discreminder, followed by a screen with a label of "Choose the game language" and three buttons with each language, this screen will only show up the first tiem you execute the game, this screen can be modified to less languages or suppressed as a contingency measure.
 When the language has been chosen, an art image of the game and a label that says "Press any key / button to continue" apears. Once a key or button is pressed, the main menu will open with an art image or background map and four buttons to go to campaign, options, credits and quit menus. This screen will have a layout of buttons like this (the buttons could move to the center depending on the background art that is placed at the end):
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout_1.jpg?raw=true)
 ###Campaign
-
+When you click campaign, a new screen opens with the buttons Continue and New Game. From this screen you can return to the main menu with the back button in the bottom right corner.
+When you click New Game, you will jump to a game mode selection screen, 1 or 2 players, if you choose 1, start the game, if you choose 2, an information message will come saying that player 1 will be Link and 2 Zelda. If a key is pressed, as the text has already been read, the game starts. If New Game is clicked with a saved game, a warning message will appear that the saved game will be overwritten, with the option of yes (proceed with the behavior described above) and no, return to the campain menu.
+When clicking Continue, choose game mode, 1 or 2 and proceed with the behavior described above, and continue the game saved.
 ###Options
 
 ###Credits
