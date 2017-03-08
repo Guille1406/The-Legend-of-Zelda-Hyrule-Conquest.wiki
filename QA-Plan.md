@@ -67,4 +67,18 @@ This is the methodology we gonna use to make the true releases:
 
 ![](http://helicaltech.com/wp-content/uploads/2015/12/bugcycle1.png)
 
+* Open: Bug founded. 
+
+* Assigned:Bug assigned by the attendant of the module.
+
+* Rejected: Is not bug.
+
+* Fixed: Solved?
+
+* To be verified: Verify if it's trully solved 
+
+* Re-Opened: Not solved, cycle again.
+
+* Closed: Solved
+
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
