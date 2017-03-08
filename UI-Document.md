@@ -68,3 +68,11 @@ Quit Game: Quit the game. It works just like the main menu quit.
 
 The layout of this screen will be like this:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%202.jpg?raw=true)
+
+#HUD
+
+##In-game HUD
+
+##Inventory
+
+##Dialogue HUD
