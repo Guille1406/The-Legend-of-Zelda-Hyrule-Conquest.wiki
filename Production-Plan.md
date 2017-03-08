@@ -33,9 +33,21 @@ In our company we have a Risk list about things that can go wrong, like the lack
 
 | **Risk**            | **Probability** | **Impact**| 
 |------              |-------------|--------|
-| Not enough time to | | |
-|finish the game     | | |
-
+| Not enough time to finish the game   |low|High |
+| Enemies AI doesn't work properly |Medium| Medium |
+| Memory Leaks | Low | Low |
+| UI not accurately responsive | Low | High |
+| Multiplayer camera doesnt work properly | Medium | Medium |
+| Dash doesnt work  | low | medium |
+| Relese "X" time has arrived and is not ready | | |
+|  Not enough time to make the single player | | |
+| We cant implement the minimap | | |
+| A member of the team quit  | | |
+| Link cant throw Zelda  | | |
+| Bugs not finded or fixed  | | |
+| The programmers do not understand each other and the code is poorly optimized  | | |
+| The game crash   | | |
+|
  
 #Contingency Plan 
 
