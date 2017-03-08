@@ -35,6 +35,10 @@ The following screens have layouts similar to this:
 
 To the left the labels of which option is, and to the right the interaction method to modify the option, can be a button, a scrollbar like the one in the layout (the box to the right of the scrollbar a label with the value of it), or a box with a check as the square that is in the layout.
 
+In controls there is the option of Controller Sensitivity, to adjust the sensibility of the controller joystics, there is also an analog option with the mouse. Another option is to see the layout of controls, pressing the button, opens a screen with an image of a controller with indications of which makes each button, there is also an analog option with the mouse and keyboard.
+
+We are aming to controller support, but as the project is public and accessible to everyone who has pc, we plan to add support for keyboard and mouse. The mouse and keyboard support will be cut down as a contingency if we do not have enough time.
+
 
 
 
