@@ -2,7 +2,7 @@ This document will be of use for anyone who wants to check anything about the ar
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/front%20page.png)
 
-* * *
+----------------------------------
 
 ## **Art Style**
 
@@ -15,10 +15,12 @@ Regarding to the Character art, we used the sprites of Zelda: Minish Cap as a re
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/crew.png)
 
+----------------------------------
+
 ## **Setting**
 
 This game will be set in Hyrule Kingdom, including different biomes, like dungeon, forest, cave, mountain and Hyrule Castle. As mentioned before there will be artistic variations to adapt the biomes to our game. Here are some examples:
-
+(The following gifs contain some of the animations we implemented)
 ### Hyrule Fields
 (Forest variation)
 
@@ -37,15 +39,17 @@ This game will be set in Hyrule Kingdom, including different biomes, like dungeo
 ### Dungeon
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dungeon.gif)
 
+----------------------------------
+
 # **HUD**
 
 HUD will be changed in order to fit more properly the nowadays controller inputs. Here is an early mattepainting of the HUD (Not final art). Some changes will be made in order to clearly show which weapon has each player.
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/%5E276DE5F67815DBD39ADE011974D516605D79FE4211CA5A8F6A%5Epimgpsh_fullsize_distr.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hud_ui_design.png)
 
 Every time a conversation is started, there will be displayed an art of the character talking. Here's another early mockup of the conversation UI.
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/%5E94FD2DC59CE612C400B3BB48BBA1411D7F9F5E596517424369%5Epimgpsh_fullsize_distr.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dialog_ui_design.png)
 
 ------------------------------------
 
@@ -74,9 +78,16 @@ This is the rooster of the main characters of the story:
 
 •	**Final Boss:** Like the villain, Zelda and the messenger, the boss was made from scratch. The design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing.
 
+----------------------------------
 
-##Technical Guidelines
+#Technical Guidelines
+###Camera
+In order to do an efficient camera that worked for the two players, many iterations and options were made. Finally, a camera with zoom was chosen, so that when players went far from each other, the camera would zoom out in order to keep both players inside the frame. 
+As for the screen resolution, it will be of 1280x720p.
 
+###Other details
+-The art of the game itself (tilesets, player and character spritesheets) will be of the original scale of the game x2. However Ui elements will be in the window scale (1280x720p).
+###Software
 For the art of project, we will use 3 programs.
 
 •	Photoshop: Will be used to create the conversation sprites, and original sprites, and for the tilesets. Any tileset will be checked so there is no unused space.
