@@ -22,3 +22,10 @@ The layout of this screen will be like this:
 ###Credits
 
 ###Quit
+
+The layout of this screen, and the warning labels, will be like this:
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%206.jpg?raw=true)
+###In-game menu
+
+The layout of this screen will be like this:
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%202.jpg?raw=true)
