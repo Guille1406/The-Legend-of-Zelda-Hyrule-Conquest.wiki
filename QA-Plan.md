@@ -55,7 +55,9 @@ Exemple:
 
 * Text
 
-###Play Testing
+###Play Testing 
+
+This is the methodology we gonna use to make the true releases:
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/QA%20Plan.png?raw=true)
 
