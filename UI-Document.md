@@ -34,6 +34,11 @@ The layout of this screen, and the warning labels, will be like this:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%206.jpg?raw=true)
 
 ###In-game menu
-#WIP
+Accessing this menu opens a screen with five buttons:
+Resume: You continue the game, as if you had not entered this menu.
+Load last checkpoint: Load the last checkpoint triggered by the player.
+Options: Without leaving the game, you access the menu of options, just like the main menu option.
+Main menu: Quit the game and you go to the main menu.
+Quit Game: Quit the game. It works just like the main menu quit.
 The layout of this screen will be like this:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%202.jpg?raw=true)
