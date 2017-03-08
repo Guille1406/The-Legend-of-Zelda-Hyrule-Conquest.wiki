@@ -41,10 +41,13 @@ The main ones are:
 
 Move  
 Melee Attack  
+Spin Attack  
 Block Attack  
 Ranged Attack  
 Piggybacking Zelda  
 Throw boomerang  
+Throw objects
+Stun enemies  
 Push objects  
 Breaking objects  
 Tumble  
@@ -55,6 +58,14 @@ Pick Rupee
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 #Dynamics
+
+In the section of dynamics we have:
+
+Throw the boomerang to collect objects
+Upload Zelda to an elevated area
+Throw a fire arrow to blow up a bomb
+
+Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.
 
 #Characters
 
