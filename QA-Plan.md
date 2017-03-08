@@ -23,19 +23,19 @@ There will be a first version of every release (v.0.X.0) without QA Test, and th
 
 **Critical Bug**: Bug that prevent continued gameplay or progression. Must be solved in the less time needed, even if the next release has to be delayed.
 
-Exemples:
+Exemple:
 
 * The game crash.
 
 **High Priority Bug**: Bug that negatively affect gameplay, but don’t produce crash. It can`t be in the last release.
 
-Exemples:
+Exemple:
 
 * Collision bug, player can go through objects. 
 
 **Low Priority Bug**: Bug that don’t significantly affect gameplay, and it's difficult to detect. 
 
-Exemples:
+Exemple:
 
 * Objects have a small patch of corrupted or missing graphics.
 
@@ -56,5 +56,7 @@ Exemples:
 * Text
 
 ###Play Testing
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/QA%20Plan.png?raw=true)
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
