@@ -28,7 +28,7 @@ The layout of this screen will be like this:
 This option will show you all the credits of the game. As they are short enough, whole credits will be displayed, when they finish, it automatically returns to the main menu.
 
 ###Quit
-
+This option allows you to exit the game, when you press, a warning label comes out saying if you are sure and let you choose with two buttons, yes, you leave the game, no, you return to the main menu.
 The layout of this screen, and the warning labels, will be like this:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%206.jpg?raw=true)
 
