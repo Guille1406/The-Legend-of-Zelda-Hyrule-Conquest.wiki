@@ -24,7 +24,20 @@ The layout of this screen will be like this:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%205.jpg?raw=true)
 
 ###Options
-#WIP
+When you access this menu, a screen with four buttons opens: Controls, Video Settings, Audio and gameplay.
+
+The layout of this screen will be like this:
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%206.jpg?raw=true)
+
+The following screens have layouts similar to this:
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/button_layout%203.jpg?raw=true)
+
+To the left the labels of which option is, and to the right the interaction method to modify the option, can be a button, a scrollbar like the one in the layout (the box to the right of the scrollbar a label with the value of it), or a box with a check as the square that is in the layout.
+
+
+
+
 
 ###Credits
 This option will show you all the credits of the game. As they are short enough, whole credits will be displayed, when they finish, it automatically returns to the main menu.
