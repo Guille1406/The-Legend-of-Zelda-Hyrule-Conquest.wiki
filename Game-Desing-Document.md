@@ -3,7 +3,8 @@
 1.[Intro](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Intro)   
 2.[Overview](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Overview)  
 3.[Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Mechanics)  
-4.[Dynamics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Dynamics)        
+4.[Dynamics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Dynamics)  
+5.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Characters)       
 
 
 
@@ -66,7 +67,8 @@ Throw the boomerang to collect objects
 Upload Zelda to an elevated area  
 Throw a fire arrow to blow up a bomb  
 
-Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.
+Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.  
+[Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 #Characters
 
@@ -92,12 +94,16 @@ A mysterious messenger who comes to help our heroes, appears and disappears with
 
 
 ##Dark Ogity
+The villain of history, an evil sorcerer who wants to seize the power of triforce and summon the destroyer of the world and control it to destroy the kingdom of hyrule and dominate the world.
 
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/208e113313bf05da22625ed620c21435b25dafe4/Wiki%20pictures/dark_Ogity_pixel.png)  
+
+[Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 
 #Enemies
 
-In The legend of Zelda: Hyrule Conquest you will find enemies of different biomes, and different characteristics that you will have to discover how to overcome them during your trip to carry out your mission: save hyrule.
+In **The legend of Zelda: Hyrule Conquest** you will find enemies of different biomes, and different characteristics that you will have to discover how to overcome them during your trip to carry out your mission: save hyrule.
 
 ##Sewers
 
