@@ -38,13 +38,13 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 
 
 #Mechanics
-On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Characters)  
+On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
 The main ones are:
 
 **Move:**  *Link and Zelda can move in 8 directions*  
 **Melee Attack:** *Link can attack melee with his sword or master sword*  
 **Spin Attack:**  *Link can make a spinning attack*   
-**Block Attack:**  *Link can be protected from enemy projectiles using the shield*  
+**Block Attack:**  *Link can be protected from enemy projectiles using the shield, and Zelda with a Special Magic Shield*  
 **Ranged Attack:**  *Zelda can shoot an arrow or fire arrow using her bow*  
 **Piggybacking Zelda:**  *Link will be able to catch Zelda for later throw her or leave it in the same place*  
 **Throw boomerang:**  *Zelda can throw her boomerang to destroy or pick objects*  
@@ -67,7 +67,7 @@ Throw the boomerang to collect objects
 Upload Zelda to an elevated area  
 Throw a fire arrow to blow up a bomb  
 
-Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#Mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.  
+Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.  
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 #Characters
