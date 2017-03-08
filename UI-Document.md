@@ -75,6 +75,7 @@ The layout of this screen will be like this:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hud_ui_design.png?raw=true)
 
 ##Inventory
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Inventory_design.jpg?raw=true)
 
 ##Dialogue HUD
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dialog_ui_design.png?raw=true)
