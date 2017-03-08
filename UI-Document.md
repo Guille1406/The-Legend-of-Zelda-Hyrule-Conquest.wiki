@@ -39,9 +39,15 @@ In controls there is the option of Controller Sensitivity, to adjust the sensibi
 
 We are aming to controller support, but as the project is public and accessible to everyone who has pc, we plan to add support for keyboard and mouse. The mouse and keyboard support will be cut down as a contingency if we do not have enough time.
 
+In Video Settings there are the options of:
+Scele: Allows you to adjust the size of the sprites that are displayed on the screen. This option may not be in the final game depending on what type of camera we use.
+Fullscreen: With a checkable box you can switch between window and fullscreen mode.
+Brightness: Adjusts the brightness of the game with a scrollbar. This option can be cut down as contingency.
+VSYNC: With a checkable box you can switch between VSYNC on or off.
 
+In audio there will be three scrollbars, one to control the overall volume, another for the volume of the music and another for the volume of the SFX. As a contingency, this option can be reduced to a single scrollbar of overall volume.
 
-
+In gameplay there will be the option of showing or hiding the HUD, with a checkable box, and the option to change the language of the game (this will be a label like in the layout, but at its right will be three buttons with the languages available), in case the language chosen at the beginning is wanted to change.
 
 ###Credits
 This option will show you all the credits of the game. As they are short enough, whole credits will be displayed, when they finish, it automatically returns to the main menu.
