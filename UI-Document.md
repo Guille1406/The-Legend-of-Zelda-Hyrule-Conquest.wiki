@@ -4,7 +4,7 @@ WIP
 ##Diagram and how to interpret it
 In the diagram you can see the flow, the menus and the options that are in the game.
 The arrows with a continued line indicates a change of screen, the discontinuations indicate that this option is in the same screen, for example, in the main menu, there's campaign, options, credits and quit, when you press campaign, another screen apears with continue and new game.
-![Left clic and open it in another window to be able to make zoom and examine the diagram](https://raw.githubusercontent.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/master/Wiki%20pictures/UI_Diagram.png)
+![Left clic and open it in another window to be able to make zoom and examine the diagram](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/UI%20Diagram.png?raw=true)
 Right click and open it in another window to be able to make zoom and examine the diagram.
 ##Diagram Explanation
 ###Main menu
