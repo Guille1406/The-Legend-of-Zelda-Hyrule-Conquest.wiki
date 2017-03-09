@@ -1,7 +1,6 @@
-##Work calendar and Work Schedule
 
 
-We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
+
 
 And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the task to do.
 
@@ -96,8 +95,11 @@ In our company we have a Risk list about things that can go wrong, like the lack
 
 
 
-##Definition of Done
+##Development Schedule
 
+We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
+
+###Releases 
 **v0.1.0.0**
  
 * A map can be created and painted with its layers.
