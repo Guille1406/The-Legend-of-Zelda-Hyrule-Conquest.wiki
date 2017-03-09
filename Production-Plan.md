@@ -31,12 +31,11 @@
 
 
 
-| **Risk**            | **Probability** | **Impact**| 
+| *Risk*           | *Probability* | *Impact*| 
 |------|-------------|--------|
 | Not enough time to finish the game   |Low|High |
 | UI not accurately responsive | Low | High |
 | Link cant throw Zelda  | Low |High |
-| The game crash   |Low |High|
 | A member of the team quit  | Low |High |
 | Enemies AI doesn't work properly |Medium| Medium |
 | Multiplayer camera doesnt work properly | Medium | Medium |
@@ -56,21 +55,18 @@
 In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have four options.
 + Avoidance
 + Reduction 
-+ Deferreal
++ Deferral
 + Retention
 
 |Risk| Type of Contingency | Explanation |
-|----|--------|--------|
-| Not enough time to finish the game | Avoidance risk and Reduction risk | 
-|In case of running out of time, we will use the contingency plan and we will  cut NPC and secondary mechanics, audios or animations. |
-
-| UI not accurately responsive |  |  |
-| Link cant throw Zelda  |  | |
-| The game crash   | ||
-| A member of the team quit  |  | |
-| Enemies AI doesn't work properly ||  |
-| Multiplayer camera doesnt work properly |  |  |
-| Relese "X" time has arrived and is not ready || |
+|---|:---:|---|
+|Not enough time to finish the game |**Avoidance** risk and **Reduction** risk |In case of running out of time, we will use the contingency plan and we will  cut NPC and secondary mechanics, audios or animations. |
+| UI not accurately responsive | **Avoidance** risk and **Reduction** risk   |If there is some element of the UI that does not respond as it should, it would be best to try to replace it or as a last resort to eliminate it.  |
+| Link cant throw Zelda  |  **Avoidance** risk and **Reduction** risk  |Being one of the most important mechanics, we would focus the work on moving the mechanics forward even if we stop implementing other less important ones. |
+| A member of the team quit |**Retention** risk and **Avoidance risk**  |It depends on the member of the group that fails we will have to eliminate tasks of the scope that was in charge |
+| Enemies AI doesn't work properly |**Deferral** risk and **Reduction** risk|We will try to focus the work on optimizing the pathfinding and in case of not achieving it, we would try to advance the project to the point that this problem can be solved more easily  |
+| Multiplayer camera doesnt work properly |**Reduction** risk |As we have a member who has already created a camera, in the case of not being able to create the planned we will use that of the member  |
+| Relese "X" time has arrived and is not ready |**Deferral** risk|If the day of a Release arrives and we do not have the minimum points to perform it, we will expedite the delivery until the next delivery of Release |
 | Problems with audio channels |  | |
 | Dash doesnt work  |  |  |
 | Bugs not finded or fixed  |||
@@ -161,6 +157,9 @@ In our company we have a Risk list about things that can go wrong, like the lack
 ### 5th Meeting 
 
 ### 6th Meeting 
+
+cada uno se puso a hacer su parte de wiki, definimos el plan de riesgos y contingencias.
+Definimos las fechas de las releases y su contenido. 
 
 
 
