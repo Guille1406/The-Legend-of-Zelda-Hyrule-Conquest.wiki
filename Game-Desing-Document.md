@@ -40,7 +40,8 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 Our history is divided into three acts.
   
 ##Introduction
-Link wake up
+>Link wake up.
+
 Link wakes up in a bed of hyrule kingdom, hears voices that are speaking in the other room.
 When he leaves, he meets Zelda, telling him to hurry to the throne room.
 On entering, they meet the king talking to a mysterious messenger, on approaching she speaks to Link and Zelda and tells them that there is no time to lose, an evil power is blocking the village of hyrule and tries to get the triforce.
