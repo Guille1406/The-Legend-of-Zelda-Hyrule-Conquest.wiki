@@ -40,6 +40,7 @@ Regarding to the Character art, we used the sprites of Zelda: Minish Cap as a re
 
 This game will be set in Hyrule Kingdom, including different biomes, like dungeon, forest, cave, mountain and Hyrule Castle. As mentioned before there will be artistic variations to adapt the biomes to our game. Here are some examples:
 (The following gifs contain some of the animations we implemented)
+
 ### Hyrule Fields
 (Forest variation)
 
@@ -57,6 +58,14 @@ This game will be set in Hyrule Kingdom, including different biomes, like dungeo
 
 ### Dungeon
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dungeon.gif)
+###Palettes
+Forest palettes
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/forest%20palette.png)
+
+Dungeon palette
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dungeon%20palette.png)
 
 ----------------------------------
 
@@ -80,10 +89,14 @@ This is the rooster of the main characters of the story:
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/real%20big%20link.png)
 
-•	**Zelda:** The redesign of Zelda was made in order to change the feeling that she was just a princess. That’s why we changed the dress to a shorter blue one, and gave her a ponytail, since now she is ready to fight alongside Link. The blue color was chosen to differentiate Link from Zelda, and to differentiate her from the background.
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/link%20palettes.png)
+
+•	**Zelda:** The redesign of Zelda was made in order to change the feeling that she was just a princess. That’s why we changed the dress to a shorter blue one, and gave her a ponytail, since now she is ready to fight alongside Link. The blue color was chosen to differentiate Link from Zelda, and to differentiate her from the background. Her palette is less saturated and brighter than link's one, as her toon version has pale skin, and we based her design on that one.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20mockup.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/princess-zelda-animation-big.gif)
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20tileset.png)
 
 Original art
 
@@ -92,6 +105,8 @@ Original art
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/messenger.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/real%20big%20messenger.png)
 
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/messenger%20palette.png)
+
 Original art
 
 •	**Dark Ogity:** Main villain of the story. Many iterations were made to design this character. The palette was chosen as dark purple and red both mean danger and darkness. The main part that diferentiates this enemy from the messenger, apart from being bigger, is his face is darker and he has a big bright red eye. This is the final iteration of its shadow. 
@@ -99,9 +114,11 @@ Original art
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/boss%20shadow.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dark_Ogity_big.gif)
 
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/ojity%20palette.png)
+
 Original art
 
-•	**Final Boss:** Like the villain, Zelda and the messenger, the boss was made from scratch. The design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing.
+•	**Final Boss:** Like the villain, Zelda and the messenger, the boss was made from scratch. The design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing. The central eye has a shell that will break if it is hit. It's design may have some resemblance to the guardians of Breath of the wild, although this one has a big eye in the middle, and it is bigger, and have other weak spots. 
 
 Original art
 
