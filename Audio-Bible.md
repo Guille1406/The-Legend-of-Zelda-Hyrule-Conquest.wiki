@@ -42,5 +42,12 @@ In the following link there are all the ATTP music we will use. Some names have 
 
 ###[ATTP Soundtrack](https://drive.google.com/drive/folders/0B_nMWKFlaknXRGo1VjhqbTZsams)
  
+##New music
+
+We will add some new music to the game that fits with the moment, and we will try to take copyright free music, or either we will put the original creator in the credits. 
+In the following link there are 2 examples of music. The first one is To Glory from two steps from Hell. However we have transformed the track into an 8 bit one with GXSCC, and got the midi from Musescore. They are in wav format at this moment.
+
+###[New Music](https://drive.google.com/drive/folders/0B_nMWKFlaknXWWdoajJHY1BsOTA)
+ 
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
