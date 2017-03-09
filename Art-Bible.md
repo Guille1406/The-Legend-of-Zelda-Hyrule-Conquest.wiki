@@ -98,3 +98,4 @@ For the art of project, we will use 3 programs.
 
  
 
+Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
