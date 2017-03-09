@@ -9,9 +9,11 @@
 7.[Controlls](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#controll)  
 8.[Activity Loop](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#activity-loop)   
 9.[Puzzles](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#puzzles)  
-10.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
-11.[Map](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#map)  
-12.[Win/Lose](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#win/lose) 
+10.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters) 
+11.[Final Boss](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#final-boss) 
+12.[Enemies](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#enemies)  
+13.[Map](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#map)  
+14.[Win/Lose](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#win/lose) 
 
 
 
@@ -176,6 +178,8 @@ All our puzzles are designed to be solved with two players, in such a way that b
 >example  
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/puzzle.png)  
+
+
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 #Characters
@@ -221,6 +225,17 @@ King
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
+#Final Boss
+The final boss is the World Destroyer, this will be a difficult boss to kill.
+Which has tentacles which will try to crush Link or Zelda. Then through his eye he will throw some rays that will hurt anyone who touches them.
+This cycle will be repeated all the time.  
+
+To defeat him we must break the tentacles he has, and then use the columns to raise Zelda, which should shoot his central eye.  
+When it loses an eye or a tentacle, it falls to destroy one of the columns, until for the last eye, Zelda must shoot in the shoulders of Link.  
+Life is divided into 3 tentacles of 12 ♥ each. And three strokes in the central eye which will change color.  
+
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
+  
 
 #Enemies
 
