@@ -102,7 +102,16 @@ He addresses our heroes and tells them why he wants to free the destroyer of wor
 
 #Game Pillars
 
+Our video game is a modification of The Legend of Zelda a link to the past.
+So we wanted to keep the essence of this game.  
+Our game pillars are:  
 
+·Two players solving puzzles  
+·Simple action combat game  
+·Immersive story
+·Exploration  
+
+So all our decision were made taking this core pillars as base.
 
 #Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
