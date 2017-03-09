@@ -1,6 +1,9 @@
-##Work calendar
+##Work calendar and Work Schedule
 
 We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
+
+And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the task to do.
+
 
 ## General Calendar of Work 
 
@@ -53,10 +56,14 @@ We decided to make a calendar in function of the availability of the members. he
 ##Contingency Plan 
 
 In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have four options.
-+ Avoidance
-+ Reduction 
-+ Deferral
-+ Retention
+
++ Avoidance: The best thing you can do with a risk is avoid it. If you can prevent it from happening, it definitely won’t hurt your project. The easiest way to avoid this risk is to walk away from the cliff, but that may not be an option on this project.
+
++ Reduction: If you can’t avoid the risk, you can mitigate it. This means taking some sort of action that will cause it to do as little damage to your project as possible.
+
++ Deferral: the impact a risk can have on a project is not constant throughout the life of a project. Risk deferral entails deferring aspects of the project to a date when a risk is less likely to happen.
+
++ Retention: When you can’t avoid, reduct, or Deferral a risk, then you have to accept it. But even when you accept a risk, at least you’ve looked at the alternatives and you know what will happen if it occurs. If you can’t avoid the risk, and there’s nothing you can do to reduce its impact, then accepting it is your only choice.
 
 |Risk| Type of Contingency | Explanation |
 |---|:---:|---|
@@ -141,11 +148,11 @@ In our company we have a Risk list about things that can go wrong, like the lack
 * Final Polish.
 * Gold of the game released.
 
-###Resources List
+##Resources List
 
 this is the list that our group will use to develope "The Legend of Zelda: Hyrule Conquest"
 
-##Management
+###Management
 
 + Favro: Tool to organize the team and tasks.
 + Google Sheets
@@ -184,18 +191,31 @@ this is the list that our group will use to develope "The Legend of Zelda: Hyrul
 
 ### 1st Meeting 
 
+7/7 Members
+
 ### 2nd Meeting 
+
+7/7 Members
 
 ### 3rd Meeting 
 
+6/7 Members
+
 ### 4th Meeting 
+
+7/7 Members
 
 ### 5th Meeting 
 
+7/7 Members
+
 ### 6th Meeting 
 
-cada uno se puso a hacer su parte de wiki, definimos el plan de riesgos y contingencias.
-Definimos las fechas de las releases y su contenido. 
+6/7 Members
+
++ Each one started to do his part of wiki.
++ we defined the plan of risks and contingencies.
++ We define the dates of the releases and their content.
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
 
