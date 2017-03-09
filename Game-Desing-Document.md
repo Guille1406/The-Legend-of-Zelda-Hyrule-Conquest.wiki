@@ -9,10 +9,10 @@
 7.[Controlls](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#controll)  
 8.[Activity Loop](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#activity-loop)   
 9.[Puzzles](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#puzzles)  
-10.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters) 
-11.[Final Boss](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#final-boss) 
-12.[Enemies](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#enemies)  
-13.[Map](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#map)  
+10.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)   
+11.[Final Boss](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#final-boss)   
+12.[Enemies](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#enemies)    
+13.[Map](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#map)    
 14.[Win/Lose](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#win/lose) 
 
 
@@ -170,6 +170,14 @@ Our players will experience the following activity loop:
 When they can not move to the next room they must fight or solve a puzzle in case there is one.  
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
+#Camera  
+To solve the problem of the camera when separating our characters, we have decided to use a divided camera when separated enough.
+For this we will use a line separating both chambers and rotating depending on which area of the map are our characters  
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Camera_display.png)  
+
+
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  
 
 #Puzzles
 
@@ -179,10 +187,28 @@ All our puzzles are designed to be solved with two players, in such a way that b
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/puzzle.png)  
 
+>"All doors are closed"  
+In this puzzle players must use the mechanics of raising Zelda to the back of Link to be able to activate the button that is in the upper area, this opens the first door.
+In this zone there will be an enemy which they will have to defeat. Once defeated, Zelda must shoot the target on the wall and can access the room on the right.  
+Here Link must send Zelda to the other part of the room.
+Here Zelda must use the target again to open the door that connects it to the room on the left.
+Here enemies will appear in both rooms where Link and Zelda must fight. Once defeated the enemies all the doors open. Giving way to Link and Zelda to the largest button which needs two players to activate.  
+
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 #Characters
+
+Both characters have the same statistics. Share life 5 hearts. And both run at 2 speed.  
+Can carry two different weapons.  
+Link: Sword, Master Sword.  
+Zelda: Bow, Boomerang.  
+The damage dealt depends of the enemy.
+
+The damage they receive will depend on the area they are in.  
+In the first zone (sewers) will receive 1/4 ♥.  
+In the second (dungeon) receive 1/2 ♥.  
+In the third (castle) will receive 1 ♥.  
 
 ##Link
 The player one Character, the hero of hyrule and an expert swordsman, usually travels alone but this time will be well accompanied.
@@ -232,7 +258,11 @@ This cycle will be repeated all the time.
 
 To defeat him we must break the tentacles he has, and then use the columns to raise Zelda, which should shoot his central eye.  
 When it loses an eye or a tentacle, it falls to destroy one of the columns, until for the last eye, Zelda must shoot in the shoulders of Link.  
-Life is divided into 3 tentacles of 12 ♥ each. And three strokes in the central eye which will change color.  
+Life is divided into 3 tentacles of 12 ♥ each. And three strokes in the central eye which will change color.    
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/boss.png)
+
+>tentacles must be added to the sprite  
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
   
