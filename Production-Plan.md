@@ -33,7 +33,7 @@
 
 | **Risk**            | **Probability** | **Impact**| 
 |------              |-------------|--------|
-| Not enough time to finish the game   |low|High |
+| Not enough time to finish the game   |Low|High |
 | UI not accurately responsive | Low | High |
 | Link cant throw Zelda  | Low |High |
 | The game crash   |Low |High|
@@ -42,7 +42,7 @@
 | Multiplayer camera doesnt work properly | Medium | Medium |
 | Relese "X" time has arrived and is not ready | Medium|Medium |
 | Problems with audio channels | Medium | Medium|
-| Dash doesnt work  | low | medium |
+| Dash doesnt work  | Low | Medium |
 | Bugs not finded or fixed  |Low|Medium|
 | Gamepad does not work properly | Low| Medium|
 | The programmers do not understand each other and the code is poorly optimized |Low |Medium |
