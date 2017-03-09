@@ -36,6 +36,13 @@ All in uppercase.
     #define TILE_COLLISION_ID 128
 
 
+##Comments:
+For single line comments we will use //
+
+    //Comment example
+
+
+
 #Target Hardware
 Our game will be released for Windows 7 (32 bits) or later, with at least 2GB RAM. 
 
