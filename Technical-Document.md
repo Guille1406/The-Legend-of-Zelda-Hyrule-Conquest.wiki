@@ -58,6 +58,13 @@ This two types will be accepted:
     {
     int x =0;
     }
+
+##Variables Name
+The variables will have a prefix which indicates the type.
+    int I_lives;
+    bool B_alive;
+    String S_name;
+
 #Target Hardware
 Our game will be released for Windows 7 (32 bits) or later, with at least 2GB RAM. 
 
