@@ -50,9 +50,12 @@
 | We cant implement the minimap | Medium |Low |
 | The brightness does not adjust| Medium | Low| 
 | Memory Leaks | Low | Low |
+
 ##Contingency Plan 
+
 In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have three options: Avoid it , mitigate it or accept it, depending of the huge and
 
+|Risk| Type of Contingency | Explanation
 ##User Stories and Definition of Done
 ### User Story 
 
