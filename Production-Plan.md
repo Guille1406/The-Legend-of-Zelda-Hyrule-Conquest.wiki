@@ -2,7 +2,7 @@
 
 
 
-And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the task to do.
+
 
 
 
@@ -92,15 +92,16 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | The brightness does not adjust|risk **Retention** and risk **Deferral** |If it is not possible to create the scroll that adjusts the brightness, a default one will be set | 
 | Memory Leaks |risk **Reduction **  | The QA department will test it from time to time and keep the code with the least amount of memory leaks |
 
+##Development Method
 
-
+And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the task to do.
 
 ##Development Schedule
 
-We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
-Since we are working on the Scrum method, our work is focused on sprints that we call Releases, which have dates previously assigned with a group discussion.
+We decided to make a calendar in function of the availability of the members. here is our [Calendar.](https://calendar.google.com/calendar/render#main_7%7Cmonth)
+Since we are working with the Scrum method, our work is focused on sprints that we call Releases, which have dates previously assigned with a group discussion.
 
-At the end we will have 10 Releases, below is the description of each one. 
+At the end we will have 10 Releases, below this the description of each one. 
 
 ###Releases 
 **v0.1.0.0**
@@ -168,7 +169,7 @@ At the end we will have 10 Releases, below is the description of each one.
 
 ##Resources List
 
-this is the list that our group will use to develope "The Legend of Zelda: Hyrule Conquest"
+this is the list of programs that our group will use to develope "The Legend of Zelda: Hyrule Conquest"
 
 ###Management
 
