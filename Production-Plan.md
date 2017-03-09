@@ -47,9 +47,9 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | Bugs not finded or fixed  |Low|Medium|
 | The programmers do not understand each other and the code is poorly optimized |Low |Medium |
 | The game crash   |Low |High|
-| Gamepad doesnt work properly | Low| Medium|
+| Gamepad does not work properly | Low| Medium|
 | Problems with audio channels | Medium | Medium|
- 
+| The brightness does not adjust| Medium | Low| 
 #Contingency Plan 
 
 
