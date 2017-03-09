@@ -89,6 +89,10 @@ Description of the bugs with details.
 
 If it's needed, a screenshot that show the bug or help to understand the problem.
 
+####Additional Info
+
+Information that helps to solve the bug.
+
 ####Issue table
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/issue%20table.jpg?raw=true)
