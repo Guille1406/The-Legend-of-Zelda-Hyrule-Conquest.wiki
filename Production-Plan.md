@@ -29,7 +29,7 @@
 
 ###Risk Plan
 
-In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have three options: Avoid it , mitigate it or accept it, depending of the huge and
+
 
 | **Risk**            | **Probability** | **Impact**| 
 |------              |-------------|--------|
@@ -50,8 +50,8 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | Gamepad does not work properly | Low| Medium|
 | Problems with audio channels | Medium | Medium|
 | The brightness does not adjust| Medium | Low| 
-#Contingency Plan 
-
+##Contingency Plan 
+In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have three options: Avoid it , mitigate it or accept it, depending of the huge and
 
 ##User Stories and Definition of Done
 ### User Story 
