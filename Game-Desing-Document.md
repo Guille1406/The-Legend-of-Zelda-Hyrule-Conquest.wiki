@@ -85,7 +85,7 @@ When they arrive at the city they meet with soldiers possessed, and in a house t
 >I'm badly injured and I can not fight but I know that you are stronger together.
 >Zelda Take these arrows of fire that I always carry with me and go to stop the evil Dark ogity before it opens a portal that brings to the destroyer of worlds and ends with hyrule, this one has marched to the castle where behind the room of the throne there is an old one Mausoleum that was used to seal the portal to the void.
 
-Link and Zelda run away to the castle to stop the evil dark ogity
+Link and Zelda run away to the castle to stop the evil Dark Ogity
 
 
 ##Final Act
