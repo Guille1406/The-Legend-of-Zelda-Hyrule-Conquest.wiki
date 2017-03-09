@@ -100,3 +100,5 @@ The left half for Link and the right half for Zelda.
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dialog_ui_design.png?raw=true)
 
 When a dialog is established with another character, a dark filter covers the game and above, a pixel art of Link or Zelda is shown on the left, it depends on who is speaking, and on the right the pixel art of the NPC. Above the pixel arts, there is a large box where the dialog text will be displayed. To know who speaks, pixel art will have different facial expressions, and when they speak, a label with their name will appear in the upper left/right corner of the text box where the dialogue comes out.
+
+Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
