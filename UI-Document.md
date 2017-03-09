@@ -1,17 +1,17 @@
 #Index
 * [UI Flow Diagram](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#ui-flow-diagram)
   * [Diagram and how to interpret it](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#diagram-and-how-to-interpret-it)
-* [Diagram Explanation](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#diagram-explanation)
-* [Main menu](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#main-menu)
-* [Campaign](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#campaign)
-* [Options](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#options)
-* [Credits](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#credits)
-* [Quit](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#quit)
-* [In-game menu](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#in-game-menu)
+  * [Diagram Explanation](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#diagram-explanation)
+  * [Main menu](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#main-menu)
+  * [Campaign](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#campaign)
+  * [Options](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#options)
+  * [Credits](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#credits)
+  * [Quit](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#quit)
+  * [In-game menu](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#in-game-menu)
 * [HUD](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#hud)
-* [In-game HUD](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#in-game-hud)
-* [Inventory](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#inventory)
-* [Dialogue HUD](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#dialogue-hud)
+  * [In-game HUD](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#in-game-hud)
+  * [Inventory](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#inventory)
+  * [Dialogue HUD](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#dialogue-hud)
 
 #UI Flow Diagram
 
