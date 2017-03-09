@@ -57,6 +57,10 @@ Exemple:
 
 * Text
 
+####Issue table
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/issue%20table.jpg?raw=true)
+
 ###Play Testing 
 
 This is the methodology we gonna use to make the true releases:
