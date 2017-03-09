@@ -53,13 +53,11 @@ Exemple:
 
 * Camera
 
-* Collision
+* Scripts & NPC
 
-* Graphics
+* Player
 
 * Map & Sound
-
-* Text
 
 ####Frequency
 
