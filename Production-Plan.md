@@ -1,6 +1,6 @@
 ##Work calendar
 
-[Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
+We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
 
 ## General Calendar of Work 
 
