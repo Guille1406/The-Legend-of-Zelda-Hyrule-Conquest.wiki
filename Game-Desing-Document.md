@@ -50,36 +50,28 @@ Zelda stays the part of Wisdom.
 Link stays the part of Courage.  
 The mysterious messenger stays the part of Power.  
 
-The king tells them to run to protect the triforce with their life if need be.
-
-Link and Zelda go to the courtyard of the castle, when they go out to the courtyard they encounter three evil guards, they try to escape but are finally caught and taken to the prison.
+The king tells them to run to protect the triforce with their life if need be and meet the mysterious messenger on kokori forest.
 
 ##Act 2
 
-Link and Zelda are in prison, waiting for a miracle to get out of there.
-Suddenly the mysterious messenger enters the room and releases Link and Zelda,
+Zelda and Link are equipped with sword, bow and shield and prepare to leave the sewers, and head towards Kokori Forrest.
+In the sewers they encounter a lot of enemies and puzzles to solve.
 
-He tells them to go quickly to Kokori Forrest, and defend it from the attacks of a dark army. The mysterious messenger leaves and Zelda and Link are equipped with sword, bow and shield and prepare to leave the prison, and head towards Kokori Forrest.
+When they get out of the sewers they take the road to Kokori Forest.
 
 To get there they must pass through the Dungeon of Hyrule, full of enemies and mysterious secrets.
 
 ##Act 3
 
-As they leave the sewers, Link and Zelda embark on their journey to Kokori Forrest, they pass through a town where they stop to talk to Ric, the City Salesman.
+On their journey to Kokori Forest, they pass through a town where they stop to talk to Ric, the City Salesman.
 
 He warns them of the dangers in the Dungeon of Hyrule, and gives Zelda a boomerang, they thank him and set off.
 
-
-Our heroes face many challenges and dangers within the dungeon.
-
-When they leave the dungeon they encounter (insert name) that steals the boomerang to zelda and flees, Link and zelda follow him to finally catch him and recover the boomerang.
-This tells them that he needed the boomerang to get a special sword that was hidden north of the dungeon.
-
-Link and Zelda decide to go and retrieve that sword, which turns out to be the Master Sword.
+Our heroes face many challenges and dangers within the dungeon.   
 
 Finally they arrive at Kokori Forest.
 
-When they arrive at the city they meet with soldiers possessed, and in a house they find the Mysterious Messenger, who presents / displays like Zelda of the Future wounded and it tells them because it is here and what is the danger.
+When they arrive at the city they meet with soldiers possessed, and in a house they find the Mysterious Messenger wounded, who presents as Zelda of the Future and tells them why she is here and what is the danger.
 
 >"In the future, Dark ogity an evil sorcerer who wanted to get the triforce to wake up the destroyer of worlds manages to open a portal to the past, the hyrule guard led by me tried to stop him without success.
 >Dark ogity used the portal to travel here, without another viable option, I had to jump inside the portal to be able to warn you and try to stop his feat, but it's too late for me.
@@ -94,11 +86,17 @@ Link and Zelda run away to the castle to stop the evil Dark Ogity
 Link and Zelda head towards the castle.
 When they arrive they are highly guarded and are asked if they enter using brute force or try to sneak out and enter the sewers again.
 
-Once inside, they make their way to the throne room, where, when they move the throne, they find a narrow, long hallway.
+Once inside they must find the master sword to fight versus Dark ogity, once they got it, they make their way to the throne room, when they move the throne, they find a narrow long hallway.
 
 At the end they enter a room with columns in which this Dark Ogity
 
 He addresses our heroes and tells them why he wants to free the destroyer of worlds:
+
+>Zelda does not deserve to live, forgives weak people and is too pious, this has led to the kingdom of hyurle almost the chaos and economic problems, I am thinking of destroying the Kingdom of Hyrule and form my own kingdom, where all will be submissive to my word.  
+
+The destroyer of worlds appears and devours Dark ogity, begins the final fight against the destroyer of worlds.
+
+Once defeated, Link uses the Triforce to seal the portal and recover the Kingdom
 
 #Game Pillars
 
