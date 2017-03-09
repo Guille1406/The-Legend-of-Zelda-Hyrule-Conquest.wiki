@@ -6,10 +6,12 @@
 4.[Game Pillars](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#game-pillars)   
 5.[Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#mechanics)  
 6.[Dynamics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#dynamics)  
-7.[Activity Loop](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#activity-loop)   
-8.[Puzzles](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#puzzles)  
-9.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
-10.[Map](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#map)  
+7.[Controlls](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#controll)  
+8.[Activity Loop](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#activity-loop)   
+9.[Puzzles](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#puzzles)  
+10.[Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
+11.[Map](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#map)  
+12.[Win/Lose](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#win/lose) 
 
 
 
@@ -101,7 +103,8 @@ He addresses our heroes and tells them why he wants to free the destroyer of wor
 
 The destroyer of worlds appears and devours Dark ogity, begins the final fight against the destroyer of worlds.
 
-Once defeated, Link uses the Triforce to seal the portal and recover the Kingdom
+Once defeated, Link uses the Triforce to seal the portal and recover the Kingdom.  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 #Game Pillars
 
@@ -115,7 +118,8 @@ Our game pillars are:
 ·Immersive story  
 ·Exploration   
 
-So all our decision were made taking this core pillars as base.
+So all our decision were made taking this core pillars as base.  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 #Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
@@ -153,6 +157,7 @@ Players should use these dynamics and the [Mechanics](https://github.com/Guille1
 #Controll
 We want our players to use the joycon, but the controll are the same on xbox or ps4 controll  
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Controll.png)  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 #Activity Loop
 
 Our players will experience the following activity loop:   
@@ -160,7 +165,8 @@ Our players will experience the following activity loop:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Activity%20loop%20room.png)
 
 >When entering a room, our players will be presented with the options to defeat the enemies or to go unnoticed.
-When they can not move to the next room they must fight or solve a puzzle in case there is one
+When they can not move to the next room they must fight or solve a puzzle in case there is one.  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 
 #Puzzles
@@ -169,7 +175,8 @@ All our puzzles are designed to be solved with two players, in such a way that b
 
 >example  
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/puzzle.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/puzzle.png)  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 #Characters
 
@@ -200,9 +207,6 @@ The villain of history, an evil sorcerer who wants to seize the power of triforc
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/208e113313bf05da22625ed620c21435b25dafe4/Wiki%20pictures/dark_Ogity_pixel.png)  
 
 
-
-
-
 ##NPC
 
 Ric   
@@ -213,7 +217,9 @@ Ric
 King  
 >The king of Hyrule  
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/King_sprite.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/King_sprite.png)  
+
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 
 #Enemies
@@ -291,8 +297,13 @@ The campion of all the guard, Is slow and robust but has a lot of hp. Only can g
 #Map
 
 Our map will be divided into 4 parts:  
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/map.png)
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/map.png)  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
+#Win/lose
 
+To emerge victorious from this adventure you must defeat the final boss.
+Lose if you run out of life, hearts are shared between Zelda and Link.  
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  
 
  [Back to Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
