@@ -19,9 +19,15 @@ v.1.0.X: Last release (Gold Version)
 
 There will be a first version of every release (v.0.X.0) without QA Test, and then some versions will be released after QA Tests. First one will be done by QA Lider, and when we get an stabilized version, we get external people to do Play Testing.
 
-###Bug Classification
+###Issue
 
-####By Priority
+We gonna use this parametres to make our issues:
+
+####Title
+
+Tiltle that describes the bug.
+
+####Priority
 
 **Critical Bug**: Bug that prevent continued gameplay or progression. Must be solved in the less time needed, even if the next release has to be delayed.
 
@@ -41,7 +47,7 @@ Exemple:
 
 * Objects have a small patch of corrupted or missing graphics.
 
-####By type:
+####Type:
 
 * Gameplay 
 
@@ -57,17 +63,7 @@ Exemple:
 
 * Text
 
-####Issue table
-
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/issue%20table.jpg?raw=true)
-
-###Play Testing 
-
-This is the methodology we gonna use to make the true releases:
-
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/QA%20Plan.png?raw=true)
-
-###Issues
+####Status
 
 ![](http://helicaltech.com/wp-content/uploads/2015/12/bugcycle1.png)
 
@@ -84,5 +80,15 @@ This is the methodology we gonna use to make the true releases:
 * Re-Opened: Not solved, cycle again.
 
 * Closed: Solved
+
+####Issue table
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/issue%20table.jpg?raw=true)
+
+###Play Testing 
+
+This is the methodology we gonna use to make the true releases:
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/QA%20Plan.png?raw=true)
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
