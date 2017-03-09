@@ -59,11 +59,40 @@ This two types will be accepted:
     int x =0;
     }
 
+if there's only a line of code before the if, there will be no braces:
+
+    if(true)
+      int x =0;
+
 ##Variables Name
 The variables will have a prefix which indicates the type.
+
     int I_lives;
     bool B_alive;
     String S_name;
+
+##Vertical alignment
+In classes the variables will be declared like this:
+
+    int      I_lives;
+    bool     B_alive;
+    Point    P_position;
+
+##Keep Code Simple
+
+    return hours < 24 && minutes < 60 && seconds < 60;
+
+instead of: 
+
+    if (hours < 24 && minutes < 60 && seconds < 60)
+    {
+        return true;
+    }
+    else
+    {
+        return false;
+    }
+
 
 #Target Hardware
 Our game will be released for Windows 7 (32 bits) or later, with at least 2GB RAM. 
