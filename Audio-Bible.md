@@ -4,6 +4,7 @@ The FX of this game will be obtained from the fx of Zelda: A Link to the past.
 
 As for music, we will keep some of them, yet we will add some new music of our own, or other sources.
 
+
 #FX
 
 Please keep in mind that almost every fx was extracted and ordered. However there may be some missing, because we may not use it, or rather we are working on it.
@@ -25,7 +26,9 @@ Since our Boss is original, it's Fx are too, so they are WIP.
 ##[Misc FX](https://drive.google.com/drive/folders/0B_nMWKFlaknXc0k4TmY3UU5RUkk)
 Fx like throwing plants, etc...
 
+-------------
 
+#MUSIC
 
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
