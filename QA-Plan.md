@@ -61,6 +61,10 @@ Exemple:
 
 * Text
 
+####Frequency
+
+The frequency the bugs appears.
+
 ####Status
 
 ![](http://helicaltech.com/wp-content/uploads/2015/12/bugcycle1.png)
