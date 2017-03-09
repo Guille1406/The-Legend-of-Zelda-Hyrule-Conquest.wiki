@@ -78,6 +78,7 @@ This is the rooster of the main characters of the story:
 
 •	**Final Boss:** Like the villain, Zelda and the messenger, the boss was made from scratch. The design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing.
 
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/boss.png)
 ----------------------------------
 
 #Technical Guidelines
