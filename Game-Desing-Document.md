@@ -77,7 +77,7 @@ This tells them that he needed the boomerang to get a special sword that was hid
 
 Link and Zelda decide to go and retrieve that sword, which turns out to be the Master Sword.
 
-Finally they arrive at Kokori Forrest.
+Finally they arrive at Kokori Forest.
 
 When they arrive at the city they meet with soldiers possessed, and in a house they find the Mysterious Messenger, who presents / displays like Zelda of the Future wounded and it tells them because it is here and what is the danger.
 
@@ -99,6 +99,10 @@ Once inside, they make their way to the throne room, where, when they move the t
 At the end they enter a room with columns in which this Dark Ogity
 
 He addresses our heroes and tells them why he wants to free the destroyer of worlds:
+
+#Game Pillars
+
+
 
 #Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
@@ -132,6 +136,13 @@ Throw a fire arrow to blow up a bomb
 
 Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.  
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
+
+
+#Activity Loop
+
+
+
+
 
 #Characters
 
