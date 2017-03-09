@@ -1,11 +1,9 @@
 ##Index
 * [Stabilization Procedure](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#stabilization-procedure)
 
-* [Bug Classification](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#bug-classification)
+* [Issue](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#issue)
 
 * [Play Testing](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#play-testing)
-
-* [Issues](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan#issues)
 
 ###Stabilization Procedure
 
@@ -80,6 +78,10 @@ Exemple:
 * Re-Opened: Not solved, cycle again.
 
 * Closed: Solved
+
+####Screenshot
+
+If it's needed, a screenshot that show the bug or help to understand the problem.
 
 ####Issue table
 
