@@ -1,8 +1,11 @@
 ##Work calendar and Work Schedule
 
+
 We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
 
 And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the task to do.
+
+
 
 
 ## General Calendar of Work 
@@ -26,6 +29,8 @@ And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), wh
 + May 16th: v0.8.0.0
 + May 21th: v0.9.0.0
 + May 24th: v1.0.0.0 (Gold)
+
+
 
 
 ##Risk and Contingency List
@@ -53,7 +58,10 @@ And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), wh
 | The brightness does not adjust| Medium | Low| 
 | Memory Leaks | Low | Low |
 
+
+
 ##Contingency Plan 
+
 
 In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have four options.
 
@@ -64,6 +72,7 @@ In our company we have a Risk list about things that can go wrong, like the lack
 + Deferral: the impact a risk can have on a project is not constant throughout the life of a project. Risk deferral entails deferring aspects of the project to a date when a risk is less likely to happen.
 
 + Retention: When you can’t avoid, reduct, or Deferral a risk, then you have to accept it. But even when you accept a risk, at least you’ve looked at the alternatives and you know what will happen if it occurs. If you can’t avoid the risk, and there’s nothing you can do to reduce its impact, then accepting it is your only choice.
+
 
 |Risk| Type of Contingency | Explanation |
 |---|:---:|---|
@@ -83,6 +92,8 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | We cant implement the minimap |risk **Avoidance** and risk **Deferral** |as it is a secondary aspect, if we do not have time we will not implement the minimap |
 | The brightness does not adjust|risk **Retention** and risk **Deferral** |If it is not possible to create the scroll that adjusts the brightness, a default one will be set | 
 | Memory Leaks |risk **Reduction **  | The QA department will test it from time to time and keep the code with the least amount of memory leaks |
+
+
 
 
 ##Definition of Done
@@ -148,6 +159,8 @@ In our company we have a Risk list about things that can go wrong, like the lack
 * Final Polish.
 * Gold of the game released.
 
+
+
 ##Resources List
 
 this is the list that our group will use to develope "The Legend of Zelda: Hyrule Conquest"
@@ -186,6 +199,9 @@ this is the list that our group will use to develope "The Legend of Zelda: Hyrul
 - Code: Miquel Izquierdo.
 - UI: Xavier Olivenza.
 - QA: Adrian Higuero.
+
+
+
 
 ##Record of the meetings
 
