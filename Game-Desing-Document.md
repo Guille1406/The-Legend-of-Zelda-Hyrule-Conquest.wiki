@@ -172,11 +172,7 @@ When they can not move to the next room they must fight or solve a puzzle in cas
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
 #Camera  
-To solve the problem of the camera when separating our characters, we have decided to use a divided camera when separated enough.
-For this we will use a line separating both chambers and rotating depending on which area of the map are our characters  
-
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Camera_display.png)  
-
+The camera will be fixed at a midpoint between our characters, once they try to separate, it will zoom out to a certain point in which it will not allow the players to separate more.  
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  
 
