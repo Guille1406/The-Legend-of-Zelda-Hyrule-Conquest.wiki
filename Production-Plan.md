@@ -39,15 +39,16 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | UI not accurately responsive | Low | High |
 | Multiplayer camera doesnt work properly | Medium | Medium |
 | Dash doesnt work  | low | medium |
-| Relese "X" time has arrived and is not ready | | |
-|  Not enough time to make the single player | | |
-| We cant implement the minimap | | |
-| A member of the team quit  | | |
-| Link cant throw Zelda  | | |
-| Bugs not finded or fixed  | | |
-| The programmers do not understand each other and the code is poorly optimized  | | |
-| The game crash   | | |
-|
+| Relese "X" time has arrived and is not ready | Medium|Medium |
+|  Not enough time to make the single player | High | Low |
+| We cant implement the minimap | Medium |Low |
+| A member of the team quit  | Low |High |
+| Link cant throw Zelda  | Low |High |
+| Bugs not finded or fixed  |Low|Medium|
+| The programmers do not understand each other and the code is poorly optimized |Low |Medium |
+| The game crash   |Low |High|
+| Gamepad doesnt work properly | Low| Medium|
+| Problems with audio channels | Medium | Medium|
  
 #Contingency Plan 
 
