@@ -88,7 +88,7 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | Gamepad does not work properly |risk **Avoidance** |As one of the most important aspects of the game, if this happens we will defer points that take a lot of time to resolve this critical point |
 | The programmers do not understand each other and the code is poorly optimized |risk **Reduction**  |To avoid this risk we have created the TDD in which we determined some rules to program |
 | Not enough time to make the single player |risk **Avoidance** |As it is a secondary aspect, if we dont have enought time  we will retire the single player mode  |
-| We cant implement the minimap |risk **Avoidance** and risk **Deferral** |as it is a secondary aspect, if we do not have time we will not implement the minimap |
+| We cant implement the minimap |risk **Avoidance** and risk **Deferral** |As it is a secondary aspect, if we do not have time we will not implement the minimap |
 | The brightness does not adjust|risk **Retention** and risk **Deferral** |If it is not possible to create the scroll that adjusts the brightness, a default one will be set | 
 | Memory Leaks |risk **Reduction **  | The QA department will test it from time to time and keep the code with the least amount of memory leaks |
 
