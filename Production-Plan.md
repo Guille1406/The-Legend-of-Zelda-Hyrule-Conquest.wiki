@@ -59,22 +59,22 @@ In our company we have a Risk list about things that can go wrong, like the lack
 
 |Risk| Type of Contingency | Explanation |
 |---|:---:|---|
-|Not enough time to finish the game |**Avoidance** risk and **Reduction** risk |In case of running out of time, we will use the contingency plan and we will  cut NPC and secondary mechanics, audios or animations. |
-| UI not accurately responsive | **Avoidance** risk and **Reduction** risk   |If there is some element of the UI that does not respond as it should, it would be best to try to replace it or as a last resort to eliminate it.  |
-| Link cant throw Zelda  |  **Avoidance** risk and **Reduction** risk  |Being one of the most important mechanics, we would focus the work on moving the mechanics forward even if we stop implementing other less important ones. |
-| A member of the team quit |**Retention** risk and **Avoidance risk**  |It depends on the member of the group that fails we will have to eliminate tasks of the scope that was in charge |
-| Enemies AI doesn't work properly |**Deferral** risk and **Reduction** risk|We will try to focus the work on optimizing the pathfinding and in case of not achieving it, we would try to advance the project to the point that this problem can be solved more easily  |
-| Multiplayer camera doesnt work properly |**Reduction** risk |As we have a member who has already created a camera, in the case of not being able to create the planned we will use that of the member  |
-| Relese "X" time has arrived and is not ready |**Deferral** risk|If the day of a Release arrives and we do not have the minimum points to perform it, we will expedite the delivery until the next delivery of Release |
-| Problems with audio channels | **Avoidance** risk and **Retention** risk|If we can not implement all the audios, we will take advantage of the audios that are well implemented for use in several actions |
-| Dash doesnt work  |**Avoidance** risk and **Retention** risk| Although it is an important mechanic for the fight with the final boss, we would make a redesign of the battle and eliminate this machine of the game  |
-| Bugs not finded or fixed |**Reduction** risk|We have a team member who is in charge of exhaustive search of bugs|
-| Gamepad does not work properly | | |
-| The programmers do not understand each other and the code is poorly optimized | | |
-| Not enough time to make the single player ||  |
-| We cant implement the minimap |  | |
-| The brightness does not adjust| | | 
-| Memory Leaks |  |  |
+|Not enough time to finish the game |risk **Avoidance** and risk **Reduction**|In case of running out of time, we will use the contingency plan and we will  cut NPC and secondary mechanics, audios or animations. |
+| UI not accurately responsive |risk **Avoidance**  and risk **Reduction** |If there is some element of the UI that does not respond as it should, it would be best to try to replace it or as a last resort to eliminate it.  |
+| Link cant throw Zelda  |  risk **Avoidance** and risk **Reduction** |Being one of the most important mechanics, we would focus the work on moving the mechanics forward even if we stop implementing other less important ones. |
+| A member of the team quit |risk **Retention** and risk **Avoidance** |It depends on the member of the group that fails we will have to eliminate tasks of the scope that was in charge |
+| Enemies AI doesn't work properly |risk **Deferral** and risk **Reduction** |We will try to focus the work on optimizing the pathfinding and in case of not achieving it, we would try to advance the project to the point that this problem can be solved more easily  |
+| Multiplayer camera doesnt work properly |risk **Reduction**| As we have a member who has already created a camera, in the case of not being able to create the planned we will use that of the member  |
+| Relese "X" time has arrived and is not ready |risk **Deferral** |If the day of a Release arrives and we do not have the minimum points to perform it, we will expedite the delivery until the next delivery of Release |
+| Problems with audio channels |risk  **Avoidance** and risk **Retention**|If we can not implement all the audios, we will take advantage of the audios that are well implemented for use in several actions |
+| Dash doesnt work  |risk **Avoidance** and risk **Retention** | Although it is an important mechanic for the fight with the final boss, we would make a redesign of the battle and eliminate this machine of the game  |
+| Bugs not finded or fixed |risk **Reduction** |We have a team member who is in charge of exhaustive search of bugs|
+| Gamepad does not work properly |risk **Avoidance** |As one of the most important aspects of the game, if this happens we will defer points that take a lot of time to resolve this critical point |
+| The programmers do not understand each other and the code is poorly optimized |risk **Reduction**  |To avoid this risk we have created the TDD in which we determined some rules to program |
+| Not enough time to make the single player |risk **Avoidance** |As it is a secondary aspect, if we dont have enought time  we will retire the single player mode  |
+| We cant implement the minimap |risk **Avoidance** and risk **Deferral** |as it is a secondary aspect, if we do not have time we will not implement the minimap |
+| The brightness does not adjust|risk **Retention** and risk **Deferral** |If it is not possible to create the scroll that adjusts the brightness, a default one will be set | 
+| Memory Leaks |risk **Reduction **  | The QA department will test it from time to time and keep the code with the least amount of memory leaks |
 
 
 ##User Stories and Definition of Done
