@@ -94,7 +94,11 @@ In our company we have a Risk list about things that can go wrong, like the lack
 
 ##Development Method
 
-And here is our [ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the task to do.
+The methodoly that we will use is the Scrum methodology. To organize the ideas and task the teams have 2 meetings a week at least, this meetings are face-to-face, the other days we will be connected by skype, where we can support each others.
+
+The meetings are scheduled for Tuesdays at 10:00am and Thrusday at 12:00pm. on this meetings the teams will talk about the progress on the weak, the issues founded and the new tasks util the next weekends.
+
+We are moving to favro, but for now we are working with Trello, here is our[ Work Schedule](https://trello.com/b/P9bgpvxm/summit-games), where the team is updating the tasks to do.
 
 ##Development Schedule
 
@@ -206,38 +210,6 @@ this is the list of programs that our group will use to develope "The Legend of 
 - UI: Xavier Olivenza.
 - QA: Adrian Higuero.
 
-
-
-
-##Record of the meetings
-
-### 1st Meeting 
-
-7/7 Members
-
-### 2nd Meeting 
-
-7/7 Members
-
-### 3rd Meeting 
-
-6/7 Members
-
-### 4th Meeting 
-
-7/7 Members
-
-### 5th Meeting 
-
-7/7 Members
-
-### 6th Meeting 
-
-6/7 Members
-
-+ Each one started to do his part of wiki.
-+ we defined the plan of risks and contingencies.
-+ We define the dates of the releases and their content.
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
 
