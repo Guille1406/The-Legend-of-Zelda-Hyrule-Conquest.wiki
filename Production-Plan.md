@@ -161,5 +161,5 @@ In our company we have a Risk list about things that can go wrong, like the lack
 cada uno se puso a hacer su parte de wiki, definimos el plan de riesgos y contingencias.
 Definimos las fechas de las releases y su contenido. 
 
-
+Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
 
