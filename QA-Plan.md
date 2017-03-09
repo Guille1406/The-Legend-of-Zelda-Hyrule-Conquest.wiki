@@ -47,17 +47,17 @@ Exemple:
 
 ####Type:
 
-* Gameplay 
+* Logic
 
-* UI
+* UI & scenes
 
-* IA(Enemies & NPCs)
+* Camera
 
 * Collision
 
 * Graphics
 
-* Sounds & Music
+* Map & Sound
 
 * Text
 
