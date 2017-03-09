@@ -140,7 +140,7 @@ In our company we have a Risk list about things that can go wrong, like the lack
 * Final Polish.
 * Gold of the game released.
 
-##Resources List
+###Resources List
 
 this is the list that our group will use to develope "The Legend of Zelda: Hyrule Conquest"
 
