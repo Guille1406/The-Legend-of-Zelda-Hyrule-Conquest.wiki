@@ -92,9 +92,11 @@ In the HUD inside the game, at the upper right corner, there are the objects, in
 
 ##Inventory
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Inventory_design.jpg?raw=true)
+
 The inventory screen is divided vertically into two symmetrical halves. A bigger box above with the objects that own the character, and another smaller underneath with the equipped objects.
 The left half for Link and the right half for Zelda.
 
 ##Dialogue HUD
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dialog_ui_design.png?raw=true)
+
 When a dialog is established with another character, a dark filter covers the game and above, a pixel art of Link or Zelda is shown on the left, it depends on who is speaking, and on the right the pixel art of the NPC. Above the pixel arts, there is a large box where the dialog text will be displayed. To know who speaks, pixel art will have different facial expressions, and when they speak, a label with their name will appear in the upper left/right corner of the text box where the dialogue comes out.
