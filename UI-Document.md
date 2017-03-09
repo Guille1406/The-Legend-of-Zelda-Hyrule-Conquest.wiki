@@ -1,6 +1,6 @@
 #Index
 * [UI Flow Diagram](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#ui-flow-diagram)
-** [Diagram and how to interpret it](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#diagram-and-how-to-interpret-it)
+* [Diagram and how to interpret it](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#diagram-and-how-to-interpret-it)
 * [Diagram Explanation](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#diagram-explanation)
 * [Main menu](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#main-menu)
 * [Campaign](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document#campaign)
