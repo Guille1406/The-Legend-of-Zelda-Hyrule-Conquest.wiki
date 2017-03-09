@@ -85,7 +85,7 @@ The frequency the bugs appears.
 
 ####Results
 
-
+Description of the bugs with details.
 
 ####Screenshot
 
