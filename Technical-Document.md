@@ -46,6 +46,18 @@ If the comment is more extense we will use /* */
     /*Comment
     Example */ 
 
+##Placement of braces:
+
+This two types will be accepted: 
+   
+    if (true){
+    int x =0;
+    }
+
+    if(true)
+    {
+    int x =0;
+    }
 #Target Hardware
 Our game will be released for Windows 7 (32 bits) or later, with at least 2GB RAM. 
 
