@@ -77,10 +77,7 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | Memory Leaks |risk **Reduction **  | The QA department will test it from time to time and keep the code with the least amount of memory leaks |
 
 
-##User Stories and Definition of Done
-### User Story 
-
-### Definition of Done
+##Definition of Done
 
 **v0.1.0.0**
  
@@ -142,6 +139,35 @@ In our company we have a Risk list about things that can go wrong, like the lack
 
 * Final Polish.
 * Gold of the game released.
+
+##Resources List
+
+this is the list that our group will use to develope "The Legend of Zelda: Hyrule Conquest"
+
+##Management
+
++ Favro: Tool to organize the team and tasks.
++ Google Sheets
+
+###Art
+
++ Photoshop: Here is where we manipulate the sprites.
++ Tiled: All the tiles and the layers.
++ Texture Packer: A tool to organize the spritesheet.
+
+###Audio
+
++Gxscc: A helpfull tool to convert a .mid into a 8bit song.
+
+###QA
+
++ Github Issues: Here is where the QA places the bugs detected.
+
+###Programmation
+
++Github : To work like a team with the advance updated.
++Visual Studio 2015: Here is where we program.  
++Violet UML Editor : Simple but it allow us to make an UML very helpfull. 
 
 ##Record of the meetings
 
