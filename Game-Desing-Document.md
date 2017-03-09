@@ -37,8 +37,9 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 #History
-Our history is divided into three acts.  
-##introduction
+Our history is divided into three acts.
+  
+##Introduction
 Link wake up
 Link wakes up in a bed of hyrule kingdom, hears voices that are speaking in the other room.
 When he leaves, he meets Zelda, telling him to hurry to the throne room.
@@ -52,7 +53,7 @@ The king tells them to run to protect the triforce with their life if need be.
 
 Link and Zelda go to the courtyard of the castle, when they go out to the courtyard they encounter three evil guards, they try to escape but are finally caught and taken to the prison.
 
-##act 2
+##Act 2
 
 Link and Zelda are in prison, waiting for a miracle to get out of there.
 Suddenly the mysterious messenger enters the room and releases Link and Zelda,
@@ -60,6 +61,35 @@ Suddenly the mysterious messenger enters the room and releases Link and Zelda,
 He tells them to go quickly to Kokori Forrest, and defend it from the attacks of a dark army. The mysterious messenger leaves and Zelda and Link are equipped with sword, bow and shield and prepare to leave the prison, and head towards Kokori Forrest.
 
 To get there they must pass through the Dungeon of Hyrule, full of enemies and mysterious secrets.
+
+##Act 3
+
+As they leave the sewers, Link and Zelda embark on their journey to Kokori Forrest, they pass through a town where they stop to talk to Ric, the City Salesman.
+
+He warns them of the dangers in the Dungeon of Hyrule, and gives Zelda a boomerang, they thank him and set off.
+
+
+Our heroes face many challenges and dangers within the dungeon.
+
+When they leave the dungeon they encounter (insert name) that steals the boomerang to zelda and flees, Link and zelda follow him to finally catch him and recover the boomerang.
+This tells them that he needed the boomerang to get a special sword that was hidden north of the dungeon.
+
+Link and Zelda decide to go and retrieve that sword, which turns out to be the Master Sword.
+
+Finally they arrive at Kokori Forrest.
+
+When they arrive at the city they meet with soldiers possessed, and in a house they find the Mysterious Messenger, who presents / displays like Zelda of the Future wounded and it tells them because it is here and what is the danger.
+
+>"In the future, Dark ogity an evil sorcerer who wanted to get the triforce to wake up the destroyer of worlds manages to open a portal to the past, the hyrule guard led by me, I try to stop you without success.
+>Dark ogity used the portal to travel here, without another viable option, I had to jump inside the portal to be able to warn you and try to stop his feat, but it's too late for me.
+>I'm badly injured and I can not fight but I know that you are stronger together.
+>Zelda Take these arrows of fire that I always carry with me and go to stop the evil Dark ogity before it opens a portal that brings to the destroyer of worlds and ends with hyrule, this one has marched to the castle where behind the room of the throne there is an old one Mausoleum that was used to seal the portal to the void.
+
+Link and Zelda run away to the castle to stop the evil dark ogity
+
+
+##Final Act
+
 
 #Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
