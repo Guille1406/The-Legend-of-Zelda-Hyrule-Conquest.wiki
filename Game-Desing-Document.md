@@ -156,7 +156,7 @@ Our players will experience the following activity loop:
 When they can not move to the next room they must fight or solve a puzzle in case there is one
 
 
-
+#Puzzles
 
 
 #Characters
@@ -274,6 +274,13 @@ The campion of all the guard, Is slow and robust but has a lot of hp. Only can g
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/4192834febd733568ae19a266364ba455778bfa0/Wiki%20pictures/big%20soldier.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hyrule%20soldier%20big.png)
 
-Return to [index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
+[Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
+#Map
+
+Our map will be divided into 4 parts:  
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/map.png)
+
+
+
+ [Back to Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
