@@ -1,4 +1,3 @@
-# Production Plan 
 
 ## General Calendar of Work 
 
@@ -67,9 +66,9 @@ In our company we have a Risk list about things that can go wrong, like the lack
 | Enemies AI doesn't work properly |**Deferral** risk and **Reduction** risk|We will try to focus the work on optimizing the pathfinding and in case of not achieving it, we would try to advance the project to the point that this problem can be solved more easily  |
 | Multiplayer camera doesnt work properly |**Reduction** risk |As we have a member who has already created a camera, in the case of not being able to create the planned we will use that of the member  |
 | Relese "X" time has arrived and is not ready |**Deferral** risk|If the day of a Release arrives and we do not have the minimum points to perform it, we will expedite the delivery until the next delivery of Release |
-| Problems with audio channels |  | |
-| Dash doesnt work  |  |  |
-| Bugs not finded or fixed  |||
+| Problems with audio channels | **Avoidance** risk and **Retention** risk|If we can not implement all the audios, we will take advantage of the audios that are well implemented for use in several actions |
+| Dash doesnt work  |**Avoidance** risk and **Retention** risk| Although it is an important mechanic for the fight with the final boss, we would make a redesign of the battle and eliminate this machine of the game  |
+| Bugs not finded or fixed |**Reduction** risk|We have a team member who is in charge of exhaustive search of bugs|
 | Gamepad does not work properly | | |
 | The programmers do not understand each other and the code is poorly optimized | | |
 | Not enough time to make the single player ||  |
