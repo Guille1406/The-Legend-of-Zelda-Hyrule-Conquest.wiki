@@ -83,6 +83,10 @@ The frequency the bugs appears.
 
 * Closed: Solved
 
+####Results
+
+
+
 ####Screenshot
 
 If it's needed, a screenshot that show the bug or help to understand the problem.
