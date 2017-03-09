@@ -1,3 +1,6 @@
+##Work calendar
+
+[Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
 
 ## General Calendar of Work 
 
@@ -21,9 +24,7 @@
 + May 21th: v0.9.0.0
 + May 24th: v1.0.0.0 (Gold)
 
-## Executive Sumary 
- 
-**What is the Product**
+
 ##Risk and Contingency List
 
 ###Risk Plan
@@ -168,6 +169,16 @@ this is the list that our group will use to develope "The Legend of Zelda: Hyrul
 +Github : To work like a team with the advance updated.
 +Visual Studio 2015: Here is where we program.  
 +Violet UML Editor : Simple but it allow us to make an UML very helpfull. 
+
+##Members of the team
+
+- Leader: Nicolas Babot. 
+- Management: Guillermo Pinto. 
+- Art+Audio: Daniel Olondriz. 
+- Design: Javier Ortiz.
+- Code: Miquel Izquierdo.
+- UI: Xavier Olivenza.
+- QA: Adrian Higuero.
 
 ##Record of the meetings
 
