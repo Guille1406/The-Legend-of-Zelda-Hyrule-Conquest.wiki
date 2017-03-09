@@ -150,7 +150,9 @@ Throw a fire arrow to blow up a bomb
 Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.  
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
-
+#Controll
+We want our players to use the joycon, but the controll are the same on xbox or ps4 controll  
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Controll.png)  
 #Activity Loop
 
 Our players will experience the following activity loop:   
