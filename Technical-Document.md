@@ -119,6 +119,20 @@ If the scene has different heights we will have one of these layers for every he
 
 #UML
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/FLOW%20DIAGRAM.png?raw=true)
+General view of game flow:
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/FLOW DIAGRAM.png)
+
+Our code has a j1Module class. Other module classes inherit from this class.
+
+
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Classes.png)
+
+Example of a Module in the game. In this case the Player module.
+
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/j1Player.png)
+
+
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
