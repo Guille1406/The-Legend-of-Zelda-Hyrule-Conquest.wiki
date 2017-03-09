@@ -43,38 +43,35 @@ The Screen Resolution if you where playing in SNES was 256 × 224 and if you pla
 ------------------------------
 
 ### Index
+1. [**Game Design Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  Narrative, Game pilars, features, puzzles...
 
-1. [**Art Bible:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Art-Bible) Original art, new concepts arts and art purpose.
+2. [**Art Bible:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Art-Bible) Original art, new concepts arts and art purpose.
 
-2. [**Audio Bible:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Audio-Bible) All Fx and Music in the game.
+3. [**Audio Bible:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Audio-Bible) All Fx and Music in the game.
 
-3. [**Game Design Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  Narrative, Game pilars, features, puzzles...
+4. [**UI Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document) Menus and HUD.
 
-4. [**Production Plan:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Production-Plan) Calendar with milestones, risk and contingency list, ecord of the meetings and postmortems.
+5. [**Technical Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Technical-Document) UML, code style, target hardware, performance budgets, branching policy, version list, changelist and build delivery method.
 
-5. [**QA plan:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan) QA workflow.
+6. [**Production Plan:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Production-Plan) Calendar with milestones, risk and contingency list, ecord of the meetings and postmortems.
 
-6. [**Technical Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Technical-Document) UML, code style, target hardware, performance budgets, branching policy, version list, changelist and build delivery method.
-
-7. [**UI Document:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/UI-Document) Menus and HUD.
-
+7. [**QA plan:**](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/QA-Plan) QA workflow.
 
 ---------------------------
 ### **Team Members**
 
 Nico Babot (Lead): https://github.com/nicobabot
 
+Javi Ortiz (Game Designer): https://github.com/JaviOrtiz
+
+Daniel Olondriz (Art Lead): https://github.com/danielolondriz
+
+Xavi Olivenza (Ui): https://github.com/xavierolivenza
+
 Miquel Izquierdo (Code Lead): https://github.com/mizquierdo97
 
 Guillermo Pinto (Management): https://github.com/Guille1406
 
-Xavi Olivenza (Ui): https://github.com/xavierolivenza
-
-Daniel Olondriz (Art Lead): https://github.com/danielolondriz
-
 Adrian Higuero (QA Lead): https://github.com/adrixdx
-
-Javi Ortiz (Game Designer): https://github.com/JaviOrtiz
-
 
 ![](http://i.imgur.com/sd3mo0Z.jpg)
