@@ -91,6 +91,14 @@ Link and Zelda run away to the castle to stop the evil Dark Ogity
 
 ##Final Act
 
+Link and Zelda head towards the castle.
+When they arrive they are highly guarded and are asked if they enter using brute force or try to sneak out and enter the sewers again.
+
+Once inside, they make their way to the throne room, where, when they move the throne, they find a narrow, long hallway.
+
+At the end they enter a room with columns in which this Dark Ogity
+
+He addresses our heroes and tells them why he wants to free the destroyer of worlds:
 
 #Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
