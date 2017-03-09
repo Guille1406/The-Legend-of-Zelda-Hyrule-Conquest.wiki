@@ -106,10 +106,11 @@ Our video game is a modification of The Legend of Zelda a link to the past.
 So we wanted to keep the essence of this game.  
 Our game pillars are:  
 
-·Two players solving puzzles  
+·Two players with diferent features  
+·Two players Puzzles  
 ·Simple action combat game  
-·Immersive story
-·Exploration  
+·Immersive story  
+·Exploration   
 
 So all our decision were made taking this core pillars as base.
 
