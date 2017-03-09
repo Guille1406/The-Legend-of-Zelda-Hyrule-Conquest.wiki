@@ -1,8 +1,10 @@
 #FX & Music
 
+![](https://s-media-cache-ak0.pinimg.com/236x/49/2d/e1/492de123ce06c0e5656a42672095805a.jpg)
+
 The FX of this game will be obtained from the fx of Zelda: A Link to the past.
 
-As for music, we will keep some of them, yet we will add some new music of our own, or other sources.
+As for music itself, we will keep some of them, yet we will add some new music of our own, or from other sources.
 
 ###Technical Guidelines
 
