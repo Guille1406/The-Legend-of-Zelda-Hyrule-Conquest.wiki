@@ -41,13 +41,13 @@
 | Enemies AI doesn't work properly |Medium| Medium |
 | Multiplayer camera doesnt work properly | Medium | Medium |
 | Relese "X" time has arrived and is not ready | Medium|Medium |
+| Problems with audio channels | Medium | Medium|
 | Dash doesnt work  | low | medium |
 | Bugs not finded or fixed  |Low|Medium|
 | Gamepad does not work properly | Low| Medium|
 | The programmers do not understand each other and the code is poorly optimized |Low |Medium |
 | Not enough time to make the single player | High | Low |
 | We cant implement the minimap | Medium |Low |
-| Problems with audio channels | Medium | Medium|
 | The brightness does not adjust| Medium | Low| 
 | Memory Leaks | Low | Low |
 ##Contingency Plan 
