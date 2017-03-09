@@ -36,6 +36,30 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
+#History
+Our history is divided into three acts.  
+##introduction
+Link wake up
+Link wakes up in a bed of hyrule kingdom, hears voices that are speaking in the other room.
+When he leaves, he meets Zelda, telling him to hurry to the throne room.
+On entering, they meet the king talking to a mysterious messenger, on approaching she speaks to Link and Zelda and tells them that there is no time to lose, an evil power is blocking the village of hyrule and tries to get the triforce.
+The king decides to separate the triforce and give a share to each.  
+Zelda stays the part of Wisdom.  
+Link stays the part of Courage.  
+The mysterious messenger stays the part of Power.  
+
+The king tells them to run to protect the triforce with their life if need be.
+
+Link and Zelda go to the courtyard of the castle, when they go out to the courtyard they encounter three evil guards, they try to escape but are finally caught and taken to the prison.
+
+##act 2
+
+Link and Zelda are in prison, waiting for a miracle to get out of there.
+Suddenly the mysterious messenger enters the room and releases Link and Zelda,
+
+He tells them to go quickly to Kokori Forrest, and defend it from the attacks of a dark army. The mysterious messenger leaves and Zelda and Link are equipped with sword, bow and shield and prepare to leave the prison, and head towards Kokori Forrest.
+
+To get there they must pass through the Dungeon of Hyrule, full of enemies and mysterious secrets.
 
 #Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
