@@ -54,14 +54,16 @@
 ##Contingency Plan 
 
 In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have four options.
-+ Avoid
++ Avoidance
 + Reduction 
 + Deferreal
 + Retention
 
 |Risk| Type of Contingency | Explanation |
 |----|--------|--------|
-| Not enough time to finish the game || |
+| Not enough time to finish the game | Avoidance risk and Reduction risk | 
+|In case of running out of time, we will use the contingency plan and we will  cut NPC and secondary mechanics, audios or animations. |
+
 | UI not accurately responsive |  |  |
 | Link cant throw Zelda  |  | |
 | The game crash   | ||
