@@ -67,6 +67,8 @@ Dungeon palette
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dungeon%20palette.png)
 
+The other palettes are in progress.
+
 ----------------------------------
 
 # **HUD**
