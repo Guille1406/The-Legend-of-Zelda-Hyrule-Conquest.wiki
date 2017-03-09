@@ -158,6 +158,11 @@ When they can not move to the next room they must fight or solve a puzzle in cas
 
 #Puzzles
 
+All our puzzles are designed to be solved with two players, in such a way that both characters must coordinate and complement each other to use their mechanics in order to solve them
+
+>example  
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/puzzle.png)
 
 #Characters
 
