@@ -36,7 +36,7 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
-#History
+#Story
 Our history is divided into three acts.
   
 ##Introduction
