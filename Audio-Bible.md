@@ -4,6 +4,13 @@ The FX of this game will be obtained from the fx of Zelda: A Link to the past.
 
 As for music, we will keep some of them, yet we will add some new music of our own, or other sources.
 
+###Technical Guidelines
+
+-All music and fx must be in a retro-style so that it fits with the original in the game.
+-All music in the game will be .ogg and all fx will be in .wav format.
+-File names should describe birefly what is that fx or track. Like village theme, or sword slash.
+-If any new music is added, there should be a link or a reference to where it was taken from.
+-GXSCC will be used to transform midi files to a 8 bit version of it.
 
 #FX
 
@@ -29,6 +36,11 @@ Fx like throwing plants, etc...
 -------------
 
 #MUSIC
+ 
+##Orignal
+In the following link there are all the ATTP music we will use. Some names have been changed, because we may use that theme in a diferent area, so it may have a diferent purpose. The audios are in mp3. Although they will be converted when used in game.
 
+###[ATTP Soundtrack](https://drive.google.com/drive/folders/0B_nMWKFlaknXRGo1VjhqbTZsams)
+ 
 
 Return to [Home](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki)
