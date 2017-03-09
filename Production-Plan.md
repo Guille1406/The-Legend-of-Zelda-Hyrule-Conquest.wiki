@@ -98,6 +98,9 @@ In our company we have a Risk list about things that can go wrong, like the lack
 ##Development Schedule
 
 We decided to make a calendar in function of the availability of the members. here is our [Calendar](https://calendar.google.com/calendar/render#main_7%7Cmonth)
+Since we are working on the Scrum method, our work is focused on sprints that we call Releases, which have dates previously assigned with a group discussion.
+
+At the end we will have 10 Releases, below is the description of each one. 
 
 ###Releases 
 **v0.1.0.0**
