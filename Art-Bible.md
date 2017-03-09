@@ -4,6 +4,25 @@ This document will be of use for anyone who wants to check anything about the ar
 
 ----------------------------------
 
+## **References**
+
+References are quite important at the time to choose an artsyle. For our game we looked for other games with great pixel art and other games from the Zelda franchise. As for our palette of colors, it was inspired by the Breath of the wild palette. We thought that a less saturated brighter color palette would fit better in our game.
+![](http://www.capsulecomputers.com.au/wp-content/uploads/2016/06/Legend-of-Zelda-Breath-of-the-Wild-Screenshot-03.jpg)
+
+As for pixel art, we obviously looked at A link to the Past, The Minish cap and Four Swords for its design. However we also were inspired by the art of Drawn to life.
+
+![](http://www.mobygames.com/images/shots/l/97269-the-legend-of-zelda-the-minish-cap-game-boy-advance-screenshot.png)
+
+Although the Pixel art is way more detailed, and it wouldnt fit well in our game, we thought that some things, like the conversations and the fully animated world were a great idea.
+
+![](http://blogs.gamefilia.com/files/imce/u574451/31415-drawntolife.jpg)
+
+For the conversation sprites we based our system from the one of fire emblem (of course, adapted to our pixel art).
+
+![](http://www.dafont.com/forum/attach/orig/4/8/481995.jpg?1)
+
+----------------------------------
+
 ## **Art Style**
 
 As for our game, in general, we will use Pixel Art as a standard. For our world, we based our art on the Zelda’s A link to the past tileset. However, some major changes were made. The color palette was changed to a more colorful one, adapted to the feeling we want to transmit to the player. The tileset was changed from an 8x8bit tileset to a 16x16bit tileset, so that we have more freedom when doing animations. There will be more animations added to the tileset, like bushes and grass moving.
@@ -66,17 +85,26 @@ This is the rooster of the main characters of the story:
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20mockup.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/princess-zelda-animation-big.gif)
 
+Original art
+
 •	**Mysterious Messenger:** As for this one we wanted to give him/her the mysterious feeling, not knowing if this one is really your ally or a foe. That’s why we chose purple and yellow for the palette. Some details of its design may help the player find out the real identity of this character.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/messenger.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/real%20big%20messenger.png)
+
+Original art
 
 •	**Dark Ogity:** Main villain of the story. Many iterations were made to design this character. The palette was chosen as dark purple and red both mean danger and darkness. The main part that diferentiates this enemy from the messenger, apart from being bigger, is his face is darker and he has a big bright red eye. This is the final iteration of its shadow. 
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/boss%20shadow.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/dark_Ogity_big.gif)
 
+Original art
+
 •	**Final Boss:** Like the villain, Zelda and the messenger, the boss was made from scratch. The design was quite a difficult one to make. Here is his sprite (work in progress) although his legs are missing.
+
+Original art
+
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/boss.png)
 ----------------------------------
