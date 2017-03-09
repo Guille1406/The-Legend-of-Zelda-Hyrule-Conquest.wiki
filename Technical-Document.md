@@ -30,10 +30,17 @@ All the variables are in lowercase.
 
     iPoint player_position;
 
+The variables will have a prefix which indicates the type.
+
+    int I_lives;
+    bool B_alive;
+    String S_name;
+
 ##Constants: 
 All in uppercase.
 
     #define TILE_COLLISION_ID 128
+    const static std::string EMPTY_CHAR = "";
 
 
 ##Comments:
@@ -64,12 +71,6 @@ if there's only a line of code before the if, there will be no braces:
     if(true)
       int x =0;
 
-##Variables Name
-The variables will have a prefix which indicates the type.
-
-    int I_lives;
-    bool B_alive;
-    String S_name;
 
 ##Vertical alignment
 In classes the variables will be declared like this:
