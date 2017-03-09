@@ -32,7 +32,7 @@
 
 
 | **Risk**            | **Probability** | **Impact**| 
-|------              |-------------|--------|
+|------|-------------|--------|
 | Not enough time to finish the game   |Low|High |
 | UI not accurately responsive | Low | High |
 | Link cant throw Zelda  | Low |High |
@@ -53,9 +53,33 @@
 
 ##Contingency Plan 
 
-In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have three options: Avoid it , mitigate it or accept it, depending of the huge and
+In our company we have a Risk list about things that can go wrong, like the lack of time or lack of staff. To deal with these issues we have four options.
++ Avoid
++ Reduction 
++ Deferreal
++ Retention
 
-|Risk| Type of Contingency | Explanation
+|Risk| Type of Contingency | Explanation |
+|----|--------|--------|
+| Not enough time to finish the game || |
+| UI not accurately responsive |  |  |
+| Link cant throw Zelda  |  | |
+| The game crash   | ||
+| A member of the team quit  |  | |
+| Enemies AI doesn't work properly ||  |
+| Multiplayer camera doesnt work properly |  |  |
+| Relese "X" time has arrived and is not ready || |
+| Problems with audio channels |  | |
+| Dash doesnt work  |  |  |
+| Bugs not finded or fixed  |||
+| Gamepad does not work properly | | |
+| The programmers do not understand each other and the code is poorly optimized | | |
+| Not enough time to make the single player ||  |
+| We cant implement the minimap |  | |
+| The brightness does not adjust| | | 
+| Memory Leaks |  |  |
+
+
 ##User Stories and Definition of Done
 ### User Story 
 
