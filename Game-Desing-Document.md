@@ -195,8 +195,15 @@ The villain of history, an evil sorcerer who wants to seize the power of triforc
 
 ##NPC
 
-Ric
-[Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
+Ric   
+> the owner of the shop of hyrule, he gives the boomerang to Zelda  
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Ric_Sprite.png)  
+
+King  
+>The king of Hyrule  
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/King_sprite.png)
 
 
 #Enemies
