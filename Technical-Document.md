@@ -43,7 +43,8 @@ For single line comments we will use //
 
 If the comment is more extense we will use /* */
 
-    /* */ 
+    /*Comment
+    Example */ 
 
 #Target Hardware
 Our game will be released for Windows 7 (32 bits) or later, with at least 2GB RAM. 
