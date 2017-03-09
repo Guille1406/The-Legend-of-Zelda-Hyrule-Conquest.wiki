@@ -150,6 +150,13 @@ Players should use these dynamics and the [Mechanics](https://github.com/Guille1
 
 #Activity Loop
 
+Our players will experience the following activity loop:   
+
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Activity%20loop%20room.png)
+
+>When entering a room, our players will be presented with the options to defeat the enemies or to go unnoticed.
+When they can not move to the next room they must fight or solve a puzzle in case there is one
+
 
 
 
@@ -182,12 +189,21 @@ The villain of history, an evil sorcerer who wants to seize the power of triforc
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/208e113313bf05da22625ed620c21435b25dafe4/Wiki%20pictures/dark_Ogity_pixel.png)  
 
+
+
+
+
+##NPC
+
+Ric
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
 
 #Enemies
 
 In **The legend of Zelda: Hyrule Conquest** you will find enemies of different biomes, and different characteristics that you will have to discover how to overcome them during your trip to carry out your mission: save hyrule.
+
+![Legend](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Enemies%20Legend.png)
 
 ##Sewers
 
