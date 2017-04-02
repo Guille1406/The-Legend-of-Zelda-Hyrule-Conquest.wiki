@@ -1,5 +1,5 @@
 
-#Index
+# Index
 1.[Intro](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#intro)   
 2.[Overview](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#overview)  
 3.[Story](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#story)   
@@ -19,7 +19,7 @@
 
 
 
-#Intro
+# Intro
 A strange and dangerous presence threatens to conquer and subdue the kingdom of hyrule under darkness.
 It is not the first time the kingdom needs your help, but this time you will not be alone.
 Recruit your partner for an original adventure in the kingdom of hyrule
@@ -28,7 +28,7 @@ Recruit your partner for an original adventure in the kingdom of hyrule
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
-#Overview
+# Overview
 
 In **The Legend Of Zelda: Hyrule Conquest**, you must join your partner in a unique adventure in which your synergy when fighting and solving puzzles will make you emerge victorious from each room full of enemies and enigmas.
 
@@ -46,10 +46,10 @@ Finally they will have to infiltrate in the castle to be able to release it of t
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
-#Story
+# Story
 Our story is divided into three acts.
   
-##Introduction
+## Introduction
 >Link wake up.
 
 Link wakes up in a bed of hyrule kingdom, hears voices that are speaking in the other room.
@@ -62,7 +62,7 @@ The mysterious messenger stays the part of Power.
 
 The king tells them to run to protect the triforce with their life if need be and meet the mysterious messenger on kokori forest.
 
-##Act 2
+## Act 2
 
 Zelda and Link are equipped with sword, bow and shield and prepare to leave the sewers, and head towards Kokori Forrest.
 In the sewers they encounter a lot of enemies and puzzles to solve.
@@ -71,7 +71,7 @@ When they get out of the sewers they take the road to Kokori Forest.
 
 To get there they must pass through the Dungeon of Hyrule, full of enemies and mysterious secrets.
 
-##Act 3
+## Act 3
 
 On their journey to Kokori Forest, they pass through a town where they stop to talk to Ric, the City Salesman.
 
@@ -91,7 +91,7 @@ When they arrive at the city they meet with soldiers possessed, and in a house t
 Link and Zelda run away to the castle to stop the evil Dark Ogity
 
 
-##Final Act
+## Final Act
 
 Link and Zelda head towards the castle.
 When they arrive they are highly guarded and are asked if they enter using brute force or try to sneak out and enter the sewers again.
@@ -109,7 +109,7 @@ The destroyer of worlds appears and devours Dark ogity, begins the final fight a
 Once defeated, Link uses the Triforce to seal the portal and recover the Kingdom.  
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Game Pillars
+# Game Pillars
 
 Our video game is a modification of The Legend of Zelda a link to the past.
 So we wanted to keep the essence of this game.  
@@ -124,7 +124,7 @@ Our game pillars are:
 So all our decision were made taking this core pillars as base.  
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Mechanics
+# Mechanics
 On **The Legend Of Zelda: Hyrule Conquest** each character will have different mechanics. For more information [See Characters](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#characters)  
 The main ones are:
 
@@ -146,7 +146,7 @@ The main ones are:
 
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
-#Dynamics
+# Dynamics
 
 In the section of dynamics we have:
 
@@ -157,11 +157,11 @@ Throw a fire arrow to blow up a bomb
 Players should use these dynamics and the [Mechanics](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#mechanics) of the previous section to solve the puzzles presented to them throughout their adventure.  
 [Back to index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document#index)
 
-#Controll
+# Controll
 We want our players to use the joycon, but the controll are the same on xbox or ps4 controll  
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Controll.png)  
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
-#Activity Loop
+# Activity Loop
 
 Our players will experience the following activity loop:   
 
@@ -171,12 +171,12 @@ Our players will experience the following activity loop:
 When they can not move to the next room they must fight or solve a puzzle in case there is one.  
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Camera  
+# Camera  
 The camera will be fixed at a midpoint between our characters, once they try to separate, it will zoom out to a certain point in which it will not allow the players to separate more.  
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)  
 
-#Puzzles
+# Puzzles
 
 All our puzzles are designed to be solved with two players, in such a way that both characters must coordinate and complement each other to use their mechanics in order to solve them
 
@@ -194,7 +194,7 @@ Here enemies will appear in both rooms where Link and Zelda must fight. Once def
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Characters
+# Characters
 
 Both characters have the same statistics. Share life 5 hearts. And both run at 2 speed.  
 Can carry two different weapons.  
@@ -207,34 +207,34 @@ In the first zone (sewers) will receive 1/4 ♥.
 In the second (dungeon) receive 1/2 ♥.  
 In the third (castle) will receive 1 ♥.  
 
-##Link
+## Link
 The player one Character, the hero of hyrule and an expert swordsman, usually travels alone but this time will be well accompanied.
 
 Specialized in melee combat, you can attack with your sword or master sword in default, in addition can take cover with your shield. You can carry your partner in the back to reach high places and gain strategic advantage or solve different puzzles.  
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/link%20pixel.png)
 
-##Zelda
+## Zelda
 
 Commonly confused with link is the princess of the kingdom of hyrule, damsel in trouble who has decided to save his kingdom next to Link.
 One shoot, one kill. Bowmaster and very skillfull with the boomerang, agile and lightweight, you can climb to the back of Link to reach high places and gain strategic advantage or solve different puzzles.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/zelda%20pixel.png)
 
-##Mysterious Messenger(Zelda from the future)
+## Mysterious Messenger(Zelda from the future)
 
 A mysterious messenger who comes to help our heroes, appears and disappears without Zelda and Link realise. Finally reveals his true identity when he is wounded in a battle.  
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/messenger%20pixel.png)
 
 
-##Dark Ogity
+## Dark Ogity
 The villain of history, an evil sorcerer who wants to seize the power of triforce and summon the destroyer of the world and control it to destroy the kingdom of hyrule and dominate the world.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/208e113313bf05da22625ed620c21435b25dafe4/Wiki%20pictures/dark_Ogity_pixel.png)  
 
 
-##NPC
+## NPC
 
 Ric   
 > the owner of the shop of hyrule, he gives the boomerang to Zelda  
@@ -248,7 +248,7 @@ King
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Final Boss
+# Final Boss
 The final boss is the World Destroyer, this will be a difficult boss to kill.
 Which has tentacles which will try to crush Link or Zelda. Then through his eye he will throw some rays that will hurt anyone who touches them.
 This cycle will be repeated all the time.  
@@ -264,13 +264,13 @@ Life is divided into 3 tentacles of 12 ♥ each. And three strokes in the centra
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
   
 
-#Enemies
+# Enemies
 
 In **The legend of Zelda: Hyrule Conquest** you will find enemies of different biomes, and different characteristics that you will have to discover how to overcome them during your trip to carry out your mission: save hyrule.
 
 ![Legend](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Enemies%20Legend.png)
 
-##Sewers
+## Sewers
 
 ###  **Rope** 
  Hyrule snakes,They charge at you when you're in front of them.  
@@ -279,27 +279,27 @@ In **The legend of Zelda: Hyrule Conquest** you will find enemies of different b
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/rope.png)                     ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/SNAKE.png)  
 
-###**Goozu**
+### **Goozu**
  Hyrule rats, they walk randomly in the room.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/ratsprite.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/Rat.png)
 
-##Dungeon
+## Dungeon
 
-###**SkullRope**
+### **SkullRope**
 Stronger than the Rope, Spawn two ropes at dead.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/skullropesprite.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/SKULLSNAKE.png)
 
-###**Keese**
+### **Keese**
 Bats that can only can be defeated by arrows
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/batsprite.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/bbd957e2c0779c30aa6cfa5e5cba976daafd087c/Wiki%20pictures/Keese.png)
 
-###**Hokobuku**
+### **Hokobuku**
 Hokubokus have a number of body segments stacks on top of one another, with the head on top. They like to bounce around in rooms. When you strike them, you knock a body segment off which will bounce around for a bit before disappearing. 
 
 
@@ -307,28 +307,28 @@ Hokubokus have a number of body segments stacks on top of one another, with the 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/bbd957e2c0779c30aa6cfa5e5cba976daafd087c/Wiki%20pictures/hokuboku.png)
 
 
-##Castle
+## Castle
 
-###**Hyrule Green Soldier**
+### **Hyrule Green Soldier**
 Real guard of hyrule controlled by the forces of evil, watch a perimeter randomly, if they see link or zelda will charge against them,
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/green%20soldier.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hyrule%20soldier%20green.png)
 
 
-###**Hyrule Blue Soldier**
+### **Hyrule Blue Soldier**
 A modification of the green soldier who can hear the steps of link and zelda.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/blue%20soldier.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hyrule%20soldier%20blue.png)
 
-###**Hyrule Bomb Soldier**
+### **Hyrule Bomb Soldier**
 Real guard of hyrule controlled by the forces of evil, who can throw bombs to our heroes, if it get hit by a fire arrow, he will explode.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/bomb%20soldier.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hyrule%20soldier%20bomb.png)
 
-###**Hyrule Champion Soldier**
+### **Hyrule Champion Soldier**
 The campion of all the guard, Is slow and robust but has a lot of hp. Only can get damaged from the back.
 
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/4192834febd733568ae19a266364ba455778bfa0/Wiki%20pictures/big%20soldier.png)
@@ -336,13 +336,13 @@ The campion of all the guard, Is slow and robust but has a lot of hp. Only can g
 
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Map
+# Map
 
 Our map will be divided into 4 parts:  
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/map.png)  
 [Back to Index](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/wiki/Game-Desing-Document)
 
-#Win/lose
+# Win/lose
 
 To emerge victorious from this adventure you must defeat the final boss.
 Lose if you run out of life, hearts are shared between Zelda and Link.  
