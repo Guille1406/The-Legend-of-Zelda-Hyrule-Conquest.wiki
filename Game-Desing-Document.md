@@ -299,13 +299,11 @@ Bats that can only can be defeated by arrows
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/batsprite.png)
 ![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/bbd957e2c0779c30aa6cfa5e5cba976daafd087c/Wiki%20pictures/Keese.png)
 
-### **Hokobuku**
+### **Statue Enemy**
 Hokubokus have a number of body segments stacks on top of one another, with the head on top. They like to bounce around in rooms. When you strike them, you knock a body segment off which will bounce around for a bit before disappearing. 
 
 
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/hokubokusprite.png)
-![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/bbd957e2c0779c30aa6cfa5e5cba976daafd087c/Wiki%20pictures/hokuboku.png)
-
+![](https://github.com/Guille1406/The-Legend-of-Zelda-Hyrule-Conquest/blob/master/Wiki%20pictures/7c03a3104196b69b250c100802389370.jpg?raw=true)
 
 ## Castle
 
